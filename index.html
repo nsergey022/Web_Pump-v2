@@ -641,7 +641,7 @@ top-0 z-50 shadow-md  ">
                                 <label for="p1z1Activ" class="col-span-2 px-4">
                                  <span id="p1z1Display" class="font-bold text-lime-400" >Зона 1.1 -(ВКЛ)-</span>
                                 </label>
-                                <input type="checkbox"id="p1z1Activ" class="col-span-2"  checked>
+                                <input type="checkbox"id="p1z1Activ" class="col-span-2  "  checked>
                              </div>
 
                             <div class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4 ">
@@ -826,32 +826,57 @@ top-0 z-50 shadow-md  ">
                                 <label><input type="checkbox" id="p2z3d6"> СБ</label>
                                 <label><input type="checkbox" id="p2z3d0"> ВС</label>
                             </div>
-
-
-
                     </div>
                 </div>
-
-
-
-
-                <!-- <div class="pt-2">
+               <!-- <div class="pt-2">
                     <button onclick="sendScheduleToSTM32()" class="w-full py-3.5 px-4 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-black font-mono font-bold text-xs  flex items-center justify-center gap-2 transition glow-cyan btn-active touch-target-lg">
                         <i class="fa-solid fa-cloud-arrow-up"></i> Передать график полива в контроллер
                     </button>
                 </div> -->
-                <div class="pb-10"></div>
+                <div class="pb-16"></div>
             </div>
         </div>
 
         <!-- ВКЛАДКА 3: НАСТРОЙКИ -->
         <div id="tabSettings" class="hidden space-y-4 ">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6">
+            <div class="grid grid-cols-1 gap-4 bg-slate-700 p-2">
                 <!-- RTC -->
-                <div class="bg-cyber-panel border border-cyber-border rounded-xl p-4 md:p-5 shadow-xl space-y-3.5">
+             <div class="grid grid-cols-2 border border-indigo-600 rounded-xl p-4 shadow-xl gap-2 bg-cyber-panel">
+                <div class="border-b border-cyber-border/60  flex items-center justify-between">
+                    <h2 class="font-bold text-sm  text-white flex items-center gap-6">
+                        <i class="fa-regular fa-clock text-cyan-400"></i> Установка времени 
+                    </h2>
+                </div>
+                <div>
+                    <button onclick="syncLocalTime()" class="  px-3 rounded-lg bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-400 border-2 border-cyan-500/40 font-mono text-xs font-semibold flex items-center justify-center gap-2 transition btn-active">
+                        <i class="fa-solid fa-rotate-angle"></i> Считать время смартфона
+                    </button>
+                </div>
+                <div>
+                    <label class="block text-[11px] font-mono text-gray-400 ">Дата</label>
+                </div>
+                <div>
+                    <label class="block text-[11px] font-mono text-gray-400 ">Время</label>
+                </div>
+                <div>
+                    <input type="date" id="rtcDatePicker" class="w-full bg-cyber-bg border border-cyber-border rounded-lg px-2.5 py-0.5 text-xs font-mono text-white focus:outline-none focus:border-cyan-500">    
+                </div>
+                <div>
+                    <input type="time" step="1" id="rtcTimePicker" class="w-full bg-cyber-bg border border-cyber-border rounded-lg px-2.5 py-0.5 text-xs font-mono text-white focus:outline-none focus:border-cyan-500">
+                </div>
+                <div class=" col-span-2 ">
+                    <button onclick="sendRTCConfig()" class="w-full py-3.5 px-4 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-black font-mono font-bold text-xs  flex items-center justify-center gap-2 transition glow-cyan btn-active touch-target-lg">
+                        <i class="fa-solid fa-paper-plane"></i> Передать время в контроллер полива
+                    </button>    
+                </div>
+
+                </div>
+
+
+                <!-- <div class="bg-cyber-panel border border-indigo-600 rounded-xl p-4 shadow-xl space-y-3.5">
                     <div class="border-b border-cyber-border/60 pb-2.5 flex items-center justify-between">
-                        <h2 class="font-bold text-sm md:text-base text-white flex items-center gap-2">
-                            <i class="fa-regular fa-clock text-cyan-400"></i> Часы Реального Времени STM32
+                        <h2 class="font-bold text-sm  text-white flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-cyan-400"></i> Установка времени 
                         </h2>
                     </div>
 
@@ -875,19 +900,104 @@ top-0 z-50 shadow-md  ">
                             <i class="fa-solid fa-paper-plane"></i> Синхронизировать RTC в STM32
                         </button>
                     </div>
-                </div>
+                </div> -->
 
                 <!-- EEPROM ПОРОГИ -->
-                <div class="bg-cyber-panel border border-cyber-border rounded-xl p-4 md:p-5 shadow-xl space-y-3.5">
+                <div class="bg-cyber-panel p-4 border border-cyber-border rounded-xl  shadow-xl space-y-0.5">
                     <div class="border-b border-cyber-border/60 pb-2.5 flex items-center justify-between">
-                        <h2 class="font-bold text-sm md:text-base text-white flex items-center gap-2">
-                            <i class="fa-solid fa-sliders text-amber-400"></i> Уставки Порогов Давления
+                        <h2 class="font-bold text-sm  text-white flex items-center gap-6">
+                            <i class="fa-solid fa-sliders text-amber-400"></i> Насторйки контроллера полива
                         </h2>
                     </div>
 
                     <div class="space-y-4">
+                        <!-- настройки 1 -->
+
+                        <div class=" grid grid-cols-2 gap-x-1 bg-cyber-bg p-2 rounded-lg border border-indigo-600">
+                            <div class="col-span-2 flex justify-center">
+                                <h3 class="text-xs font-mono font-bold text-cyan-400 uppercase ">насос 1: настройки</h3>
+                            </div>
+                            <div >
+                                <label for="sensor_1_Activ" class="col-span-2 ">
+                                 <span id="sensor_1_display" class="text-[11px] font-mono text-lime-400 uppercase ">Сенсор давления -(ВКЛ)-</span>
+                                 </label>
+                            </div>
+                            <div class=" flex justify-center  ">
+                                <input type="checkbox"id="sensor_1_Activ"  checked>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-mono text-gray-300 uppercase ">Верхнее давление</span>
+                                <span class="text-[10px] font-mono text-gray-300 ">(Bar)</span>
+                            </div>
+                            <div>
+                                <input type="number" id="p1MaxInput" min="0.5" max="5.0" step="0.1" value="1.5" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-mono text-gray-300 uppercase ">Нижнее давление</span>
+                                <span class="text-[10px] font-mono text-gray-300 ">(Bar)</span>
+                            </div>
+                            <div>
+                                <input type="number" id="p1MinInput" min="0.2" max="4.0" step="0.1" value="1.5" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-mono text-gray-300 uppercase "> максимальное давление</span>
+                                <span class="text-[10px] font-mono text-gray-300 ">(Bar)</span>
+                            </div>
+                            <div>8</div>
+                            <div>
+                                <span class="text-[11px] font-mono text-gray-300 uppercase ">давление поиска воды</span>
+                                <span class="text-[10px] font-mono text-gray-300 ">(Bar)</span>
+                            </div>
+                            <div>6</div>
+                           
+                            <div>
+                                <span class="text-[11px] font-mono text-gray-300 uppercase ">время поиска воды</span> 
+                                <span class="text-[10px] font-mono text-gray-300 ">(сек)</span>
+                            </div>
+                            <div>10</div>
+                            <div>
+                                <label for="waterFlowy_1_Activ" class="col-span-2 ">
+                                <span id="waterFlowy_1_display" class="text-[11px] font-mono text-lime-400 uppercase ">Датчик протока -(ВКЛ)-</span>
+                                </label>
+                            </div>
+                            <div class=" flex justify-center">
+                                <input type="checkbox"id="waterFlowy_1_Activ"  checked>
+                            </div>
+                            <div>
+                                <label for="relayPress_1_Activ" class="col-span-2 ">
+                                    <span id="relayPress_1_display" class="text-[11px] font-mono text-lime-400 uppercase ">реле давления -(ВКЛ)-</span>
+                                </label>  
+                            </div>
+                            <div class=" flex justify-center">
+                                <input type="checkbox"id="relayPress_1_Activ"  checked> 
+                            </div>
+                            <div>
+                                <label for="findWater_1_Activ" class="col-span-2 ">
+                                    <span id="findWater_1_display" class="text-[11px] font-mono text-lime-400 uppercase ">поиск воды -(ВКЛ)-</span>
+                                </label>  
+                            </div>
+                            <div class=" flex justify-center">
+                                <input type="checkbox"id="findWater_1_Activ"  checked>  
+                            </div>
+                            <div><span class="text-[11px] font-mono text-lime-400 uppercase ">тип датчика протока</span></div>
+                            <div class=" flex justify-between pl-6 ">
+                                <label><input type="radio" id="modeWf_p" name="modeWf1" value="1">
+                                    <span class="text-[11px]" >импульс.</span></label>
+                                    <label>    
+                                <input type="radio" id="modeWf_sw" name="modeWf1" value="0" checked="">
+                                <span class="text-[11px]" >дискрет.</span></label>
+                            </div>
+                              <div class=" col-span-2 pt-2" >
+                                <button onclick="savePumpConfig()" class="w-full py-3.5 px-4 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-400 border border-amber-500/50 font-mono font-bold text-xs md:text-sm flex items-center justify-center gap-2 transition btn-active touch-target-lg">
+                                    <i class="fa-solid fa-floppy-disk"></i> Сохранить настройки в контроллер
+                                </button>
+                              </div>
+                        </div>
+
+
+
                         <div class="bg-cyber-bg p-3 rounded-lg border border-cyber-border space-y-2.5">
-                            <h3 class="text-xs font-mono font-bold text-cyan-400 uppercase">Насос #1: Пределы</h3>
+                            <h3 class="text-xs font-mono font-bold text-cyan-400 uppercase">насос 1: настройки</h3>
                             <div>
                                 <div class="flex justify-between items-center mb-1">
                                     <label class="text-[11px] font-mono text-gray-300">Нижний порог</label>
@@ -910,7 +1020,7 @@ top-0 z-50 shadow-md  ">
                                 <input type="range" id="p1LowInput" min="0.1" max="2.0" step="0.05" value="0.5" oninput="document.getElementById('p1LowVal').innerText = parseFloat(this.value).toFixed(2) + ' бар'" class="w-full accent-amber-400 bg-cyber-panel rounded-lg h-2 cursor-pointer">
                             </div>
                         </div>
-
+                        <!-- настройки 2  -->
                         <div class="bg-cyber-bg p-3 rounded-lg border border-cyber-border space-y-2.5">
                             <h3 class="text-xs font-mono font-bold text-cyan-400 uppercase">Насос #2: Пределы</h3>
                             <div>
@@ -941,6 +1051,7 @@ top-0 z-50 shadow-md  ">
                         </button>
                     </div>
                 </div>
+                <div class="pb-16"></div>
             </div>
         </div>
 
