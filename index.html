@@ -231,6 +231,7 @@ top-0 z-50 shadow-md  ">
                 </div>
             </div>
                             <!-- общий блок температура -->
+                <label >  <!-- label для переключателя расширяем на все строки уставок так удобно нажимать -->            
             <div class="bg-cyber-bg px-1 rounded-lg border border-sky-700" id="blockHeat" >
                                     <!-- <span class="text-[10px] font-mono text-amber-500 block uppercase font-bold">Темп-ра</span> -->
                     <div class="flex items-baseline gap-1.5  justify-center">
@@ -240,7 +241,7 @@ top-0 z-50 shadow-md  ">
                     <!-- <div class="flex justify-center  -mt-1"><span class="text-xs font-mono text-amber-500 -mt-0.5">°C</span></div>  -->
                     <!-- блок уставок температуры -->
                     
-                    <label class=" cursor-pointer">  <!-- label для переключателя расширяем на все строки уставок так удобно нажимать -->
+                    
                     <div class=" grid grid-flow-row grid-rows-2 grid-cols-3 ">
                         <div class="-mt-1"><span class=" text-[9px]  font-mono text-gray-500 block">МАКС:</span></div>
                         <div class="-mt-1 text-[9px]  font-mono text-gray-500 block"><span id="heat1Max" >10.5</span></div>
@@ -277,9 +278,9 @@ top-0 z-50 shadow-md  ">
                                     </div>
                             </div></div>
                         </div>
-                    </label>
+                    
             </div>
-                                    <!-- поток -->
+                </label>                    <!-- поток -->
                 <div class="grid grid-flow-row grid-rows-3 grid-cols-3 bg-cyber-bg  rounded-lg border border-sky-700 p-1">
                         <div class="col-span-3 flex justify-center">
                             <span class=" text-[10px] font-mono text-gray-300 ">ПРОТОК ВОДЫ</span>
@@ -318,35 +319,45 @@ top-0 z-50 shadow-md  ">
             <span class="text-[10px] font-mono font-bold text-slate-400 uppercase block -mb-2">Состояние зон полива:</span>
             <div class="grid grid-cols-3 gap-2 font-mono text-[10px] ">
         <!--  Зона 1 -->
-            <div id="p1z1Badge"
+        <label >
+            <div id="z1Block" 
                 class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
-                <div class="col-span-2 "><label for="p1z1Status"><span id="p1z1StatusDispley" class="text-lime-400">Зона 1</span></div></label>
-                <div class="col-span-2 text-end "><input type="checkbox" id="p1z1Status" checked></div><!-- чек бокс дописать вызов функцию при нажатии изменения цвета и действий-->
+                <div class="col-span-3 "><span id="z1Displey" class="text-lime-400">Зона 1</span></div>
+                <div class="col-span-1 text-end ">
+                 <input type="checkbox" id="z1Toggle" checked onchange="toggleZone(1)"></div>
                 <div class="col-span-2 "><span>Старт</span></div>
                 <div class="col-span-2 text-end "><span id="p1z1SetTime">12:10</span></div>
                 <div class="col-span-3 "><span >Длит.(мин)</span></div> 
                 <div class="col-span-1 text-end"><span id="p1z1WorkMin">20</span></div>
             </div>
+        </label>
         <!--  Зона 2 -->
-            <div id="p1z2Badge"
+            <label>
+            <div id="z2Block"
                     class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
-                        <div class="col-span-2 "><label for="p1z2Status"><span id="p1z2StatusDispley" class="text-lime-400">Зона 2</span></div></label>
-                        <div class="col-span-2 text-end "><input type="checkbox" id="p1z2Status" checked></div><!-- чек бокс дописать вызов функцию при нажатии изменения цвета и действий-->
+                        <div class="col-span-3 "><span id="z2Displey" class="text-lime-400">Зона 2</span></div>
+                        <div class="col-span-1 text-end ">
+                        <input type="checkbox" id="z2Toggle" checked onchange="toggleZone(2)"></div>
                         <div class="col-span-2 "><span>Старт</span></div>
-                        <div class="col-span-2 text-end "><span id="p1z2SetTime">12:10</span></div>
+                        <div class="col-span-2 text-end "><span id="z2SetTime">12:10</span></div>
                         <div class="col-span-3 "><span >Длит.(мин)</span></div> 
-                        <div class="col-span-1 text-end"><span id="p1z2WorkMin">20</span></div>
+                        <div class="col-span-1 text-end"><span id="z2WorkMin">20</span></div>
                     </div>
+            </label>
         <!--  Зона 3 -->
-                <div id="p1z3Badge"
+                <label>                
+                <div id="z3Block"
                     class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
-                        <div class="col-span-2 "><label for="p1z3Status"><span id="p1z3StatusDispley" class="text-lime-400">Зона 3</span></div></label>
-                        <div class="col-span-2 text-end "><input type="checkbox" id="p1z3Status" checked></div><!-- чек бокс дописать вызов функцию при нажатии изменения цвета и действий-->
+                        <div class="col-span-3 "><span id="z3Displey" class="text-lime-400">Зона 3</span></div>
+                        <div class="col-span-1 text-end ">
+                            <input type="checkbox" id="z3Toggle" checked onchange="toggleZone(3)"></div>
                         <div class="col-span-2 "><span>Старт</span></div>
-                        <div class="col-span-2 text-end "><span id="p1z3SetTime">12:10</span></div>
+                        <div class="col-span-2 text-end "><span id="z3SetTime">12:10</span></div>
                         <div class="col-span-3 "><span >Длит.(мин)</span></div> 
-                        <div class="col-span-1 text-end"><span id="p1z3WorkMin">20</span></div>
-                        </div>
+                        <div class="col-span-1 text-end"><span id="z3WorkMin">20</span></div>
+                </div>
+                </label>
+
             </div>
         </div>
                 <!-- кнопки -->
@@ -410,7 +421,6 @@ top-0 z-50 shadow-md  ">
              <span id="p2PressureDisplay" class="px-2 text-2xl font-mono font-bold text-cyan-300 ">3.50</span>
              <span class="text-[10px] font-mono  font-bold  text-cyan-300">Bаr</span>
              </div>
-             <!-- <div class="flex justify-center  -mt-1"><span class="text-[10px] font-mono text-green-400">Bаr</span></div> -->
                <!-- блок уставок давления 2 -->
             <div class=" grid grid-flow-col grid-cols-2 grid-rows-3">
                <div class="-mt-1"><span class="flex justify-between text-[9px]  font-mono text-gray-500 block ">МАКС:</span> </div>
@@ -424,15 +434,14 @@ top-0 z-50 shadow-md  ">
             </div>
         </div>
              <!-- общий блок температура 2-->
+        <label >  
         <div class="bg-cyber-bg px-1 rounded-lg border border-sky-700" id="blockHeat2" >
               <div class="flex items-baseline gap-1.5  justify-center">
                 <span id="p2TempDisplay" class="text-2xl font-mono font-bold text-amber-200">24.5</span>
                 <span class="text-2xs font-mono text-amber-200 ">°C</span>
             </div>
-                 <!-- <div class="flex justify-center  -mt-1"><span class="text-xs font-mono text-amber-500 -mt-0.5">°C</span></div>  -->
-                                <!-- блок уставок температуры 2-->
-                  <label class=" cursor-pointer">  <!-- label для переключателя расширяем на все строки уставок так удобно нажимать -->
-              <div class=" grid grid-flow-row grid-rows-2 grid-cols-3 ">
+                  <!-- блок уставок температуры 2-->
+                  <div class=" grid grid-flow-row grid-rows-2 grid-cols-3 ">
                   <div class="-mt-1"><span class=" text-[9px]  font-mono text-gray-500 block">МАКС:</span></div>
                   <div class="-mt-1 text-[9px]  font-mono text-gray-500 block"><span id="heat2Max" >10.5</span></div>
                   <div class="-mt-1"></div> <!--пустая ячейка -->
@@ -441,16 +450,12 @@ top-0 z-50 shadow-md  ">
                   <div class="-mt-1"></div> <!--пустая ячейка -->
              </div>
                   <!-- ручной вкл выкл нагрев 2 -->
-                   <div class=" grid grid-cols-3 items-center">
-                    <div class="col-span-1 ">
-                        <span class="text-[8px] font-mono text-gray-300 block" >Нагрев:</span>
-                    </div>
-                    <div class="col-span-1 ">
-                        <span id="h2ModeLabel" class="text-[10px] pl-2 font-mono text-gray-300 block" >АВТО</span>
-                    </div>
-                     <div class="-mt-0.5"><div class="flex justify-center">
+                  <div class=" grid grid-cols-3 items-center">
+                    <div class="col-span-1 "><span class="text-[8px] font-mono text-gray-300 block" >Нагрев:</span></div>
+                    <div class="col-span-1 "><span id="h2ModeLabel" class="text-[10px] pl-2 font-mono text-gray-300 block" >АВТО</span></div>
+                    <div class="-mt-0.5"><div class="flex justify-center">
                          <!-- переключатель нагрева 2 -->
-                      <div  class="relative inline-flex items-center ">
+                      <div class="relative inline-flex items-center ">
                             <input type="checkbox" id="h2ModeToggle" onchange="toggleHeatControlMode(2)" class="sr-only peer">
                              <div class="w-8 h-3 bg-gray-700 peer-focus:outline-none rounded-full 
                                     peer peer-checked:after:translate-x-5 
@@ -465,10 +470,12 @@ top-0 z-50 shadow-md  ">
                                     peer-checked:bg-green-500">
                             </div>
                         </div>
-                         </div></div>
+                        </div>
+                    </div>
                   </div>
-          </label>
+          
         </div>
+        </label>
                                                 <!-- поток 2 -->
             <div class="grid grid-flow-row grid-rows-3 grid-cols-3 bg-cyber-bg  rounded-lg border border-sky-700 p-1">
                                     <div class="col-span-3 flex justify-center">
@@ -492,37 +499,46 @@ top-0 z-50 shadow-md  ">
                     <div class="bg-cyber-bg p-1.5 rounded-xl  space-y-1.5">
                         <span class="text-[10px] font-mono font-bold text-slate-400 uppercase block -mb-2">Состояние зон полива:</span>
                         <div class="grid grid-cols-3 gap-2 font-mono text-[10px] ">
-                    <!--  Зона 1 -->
-                        <div id="p2z1Badge"
+                    <!--  Зона 4 -->
+                        <label>
+                        <div id="z4Block"
                             class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
-                            <div class="col-span-2 "><label for="p2z1Status"><span id="p2z1StatusDispley" class="text-lime-400">Зона 1</span></div></label>
-                            <div class="col-span-2 text-end "><input type="checkbox" id="p2z1Status" checked></div><!-- чек бокс дописать вызов функцию при нажатии изменения цвета и действий-->
+                            <div class="col-span-3 "><span id="z4Displey" class="text-lime-400">Зона 4</span></div>
+                            <div class="col-span-1 text-end ">
+                                <input type="checkbox" id="z4Toggle" checked onchange="toggleZone(4)"></div>
                             <div class="col-span-2 "><span>Старт</span></div>
-                            <div class="col-span-2 text-end "><span id="p2z1SetTime">12:10</span></div>
+                            <div class="col-span-2 text-end "><span id="z4SetTime">12:10</span></div>
                             <div class="col-span-3 "><span >Длит.(мин)</span></div> 
-                            <div class="col-span-1 text-end"><span id="p2z1WorkMin">20</span></div>
+                            <div class="col-span-1 text-end"><span id="z4WorkMin">20</span></div>
                         </div>
-                    <!--  Зона 2 -->
-                        <div id="p2z2Badge"
+                        </label>
+                    <!--  Зона 5 -->
+                            <label>
+                            <div id="z5Block"
                                 class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
-                                    <div class="col-span-2 "><label for="p2z2Status"><span id="p2z2StatusDispley" class="text-lime-400">Зона 2</span></div></label>
-                                    <div class="col-span-2 text-end "><input type="checkbox" id="p2z2Status" checked></div><!-- чек бокс дописать вызов функцию при нажатии изменения цвета и действий-->
-                                    <div class="col-span-2 "><span>Старт</span></div>
-                                    <div class="col-span-2 text-end "><span id="p2z2SetTime">12:10</span></div>
-                                    <div class="col-span-3 "><span >Длит.(мин)</span></div> 
-                                    <div class="col-span-1 text-end"><span id="p2z2WorkMin">20</span></div>
-                                </div>
-                    <!--  Зона 3 -->
-                            <div id="p2z3Badge"
+                                <div class="col-span-3 "><span id="z5Displey" class="text-lime-400">Зона 5</span></div>
+                                <div class="col-span-1 text-end ">
+                                    <input type="checkbox" id="z5Toggle" checked onchange="toggleZone(5)"></div>
+                                <div class="col-span-2 "><span>Старт</span></div>
+                                <div class="col-span-2 text-end "><span id="z5SetTime">12:10</span></div>
+                                <div class="col-span-3 "><span >Длит.(мин)</span></div> 
+                                <div class="col-span-1 text-end"><span id="z5WorkMin">20</span></div>
+                            </div>
+                            </label> 
+                    <!--  Зона 6 -->
+                            <label>
+                            <div id="z6Block"
                                 class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
-                                    <div class="col-span-2 "><label for="p2z3Status"><span id="p2z3StatusDispley" class="text-lime-400">Зона 3</span></div></label>
-                                    <div class="col-span-2 text-end "><input type="checkbox" id="p2z3Status" checked></div><!-- чек бокс дописать вызов функцию при нажатии изменения цвета и действий-->
+                                    <div class="col-span-3 "><span id="z6Displey" class="text-lime-400">Зона 6</span></div>
+                                    <div class="col-span-1 text-end ">
+                                        <input type="checkbox" id="z6Toggle" checked onchange="toggleZone(6)"></div>
                                     <div class="col-span-2 "><span>Старт</span></div>
-                                    <div class="col-span-2 text-end "><span id="p2z3SetTime">12:10</span></div>
+                                    <div class="col-span-2 text-end "><span id="z6SetTime">12:10</span></div>
                                     <div class="col-span-3 "><span >Длит.(мин)</span></div> 
-                                    <div class="col-span-1 text-end"><span id="p2z3WorkMin">20</span></div>
-                                    </div>
-                        </div>
+                                    <div class="col-span-1 text-end"><span id="z6WorkMin">20</span></div>
+                            </div>
+                            </label> 
+                    </div>
                     </div>
                             <!-- кнопки 2-->
                             <div class="grid grid-cols-2 gap-2.5 py-3 px-2">
@@ -1362,13 +1378,14 @@ top-0 z-50 shadow-md  ">
                 appendLog(`[TX Ошибка]: ${err.message}`);
             }
         }
-
+// отправка комманды при нажатии пуск стоп насосов
         function sendPumpCommand(pumpNum, action) {
             const cmd = `AT+PUMP${pumpNum}=${action}`;
             sendRawCommand(cmd);
             appendLog(`[Запрос Н${pumpNum}]: Ожидание ответа STM32...`);
         }
 
+        // визуализация работы насосов на экране
         function setPumpState(pumpNum, isRunning) {
             if (pumpNum === 1) pump1Running = isRunning;
             if (pumpNum === 2) pump2Running = isRunning;
@@ -1419,7 +1436,7 @@ top-0 z-50 shadow-md  ">
             const now = new Date().toLocaleTimeString();
             document.getElementById('lastTelemetryTime').innerText = `Пакет: ${now}`;
         }
-
+// перенаправление вывода из консоли в окно UART log
         function appendLog(msg) {
             const consoleLog = document.getElementById('consoleLog');
             const line = document.createElement('div');
@@ -1428,7 +1445,7 @@ top-0 z-50 shadow-md  ">
             consoleLog.appendChild(line);
             consoleLog.scrollTop = consoleLog.scrollHeight;
         }
-
+// очистка вывода UART LOG
         function clearConsoleLog() {
             document.getElementById('consoleLog').innerHTML = '<div class="text-gray-600">// Лог очищен.</div>';
         }
@@ -1478,6 +1495,24 @@ top-0 z-50 shadow-md  ">
                 btnGraph.className = "flex-1  py-0  px-1  border-t-2  border-cyan-400 text-cyan-400 font-semibold flex flex-col  items-center justify-center gap-1 transition";
             }
         }
+ //  изменение цвета  блока зон полива  дописать z1Toggle z1Block
+  function toggleZone(zoneNumb){
+    const toggle = document.getElementById(`z${zoneNumb}Toggle`);
+    const displayZone = document.getElementById(`z${zoneNumb}Displey`); 
+    const displayBlok = document.getElementById(`z${zoneNumb}Block`);
+
+    if (toggle.checked) {
+        displayZone.innerText = "Зона 1";
+        displayZone.className = "text-lime-400";
+        displayBlok.className = "grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700";
+                //sendRawCommand(`AT+PUMP${pumpNum}=RELAY`);
+            } else {
+                displayZone.innerText = "Зона 1 (стоп)";
+                displayZone.className = "text-red-400 font-bold";
+                displayBlok.className = "grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-red-950";
+                //sendRawCommand(`AT+PUMP${pumpNum}=AUTO`);
+            }
+  }
 
         // изменение цвета и отправки команды для реле насоса
         function togglePumpControlMode(pumpNum) {
@@ -1510,7 +1545,7 @@ top-0 z-50 shadow-md  ">
                 sendRawCommand(`AT+HEAT${heatNum}=AUTO`);
             }
         }
-
+// отправка расписания в контроллер
         function sendScheduleToSTM32() {
             for (let p = 1; p <= 2; p++) {
                 for (let z = 1; z <= 3; z++) {
@@ -1613,7 +1648,7 @@ top-0 z-50 shadow-md  ">
         }
 // сохранение параметров в контроллер  --переделать
         function savePumpConfig() {
-            const p1Min = parseFloat(document.getElementById('p1MinInput').value);
+            const p1Min = parseFloat(document.getElementById('p1MinInput').value);  // получаем значение 
             const p1Max = parseFloat(document.getElementById('p1MaxInput').value);
             const p1Low = parseFloat(document.getElementById('p1LowInput').value);
 
@@ -1633,6 +1668,7 @@ top-0 z-50 shadow-md  ">
             alert("Настройки порогов сохранены!");
         }
 
+// что то для графика проверить 
         function initChart() {
             const ctx = document.getElementById('pressureChart').getContext('2d');
             chartInstance = new Chart(ctx, {
