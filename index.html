@@ -320,7 +320,7 @@ top-0 z-50 shadow-md  ">
                 class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
                 <div class="col-span-3 "><span id="z1Displey" class="text-lime-400">Зона 1</span></div>
                 <div class="col-span-1 text-end ">
-                 <input type="checkbox" id="z1Toggle" checked onchange="toggleZone(1)"></div>
+                 <input class="accent-lime-400" type="checkbox" id="z1Toggle" checked onchange="toggleZone(1)"></div>
                 <div class="col-span-2 "><span>Старт</span></div>
                 <div class="col-span-2 text-end "><span id="p1z1SetTime">12:10</span></div>
                 <div class="col-span-3 "><span >Длит.(мин)</span></div> 
@@ -333,7 +333,7 @@ top-0 z-50 shadow-md  ">
                     class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
                         <div class="col-span-3 "><span id="z2Displey" class="text-lime-400">Зона 2</span></div>
                         <div class="col-span-1 text-end ">
-                        <input type="checkbox" id="z2Toggle" checked onchange="toggleZone(2)"></div>
+                        <input class="accent-lime-400" type="checkbox" id="z2Toggle" checked onchange="toggleZone(2)"></div>
                         <div class="col-span-2 "><span>Старт</span></div>
                         <div class="col-span-2 text-end "><span id="z2SetTime">12:10</span></div>
                         <div class="col-span-3 "><span >Длит.(мин)</span></div> 
@@ -346,7 +346,7 @@ top-0 z-50 shadow-md  ">
                     class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
                         <div class="col-span-3 "><span id="z3Displey" class="text-lime-400">Зона 3</span></div>
                         <div class="col-span-1 text-end ">
-                            <input type="checkbox" id="z3Toggle" checked onchange="toggleZone(3)"></div>
+                            <input class="accent-lime-400" type="checkbox" id="z3Toggle" checked onchange="toggleZone(3)"></div>
                         <div class="col-span-2 "><span>Старт</span></div>
                         <div class="col-span-2 text-end "><span id="z3SetTime">12:10</span></div>
                         <div class="col-span-3 "><span >Длит.(мин)</span></div> 
@@ -501,7 +501,7 @@ top-0 z-50 shadow-md  ">
                             class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
                             <div class="col-span-3 "><span id="z4Displey" class="text-lime-400">Зона 4</span></div>
                             <div class="col-span-1 text-end ">
-                                <input type="checkbox" id="z4Toggle" checked onchange="toggleZone(4)"></div>
+                                <input class="accent-lime-400" type="checkbox" id="z4Toggle" checked onchange="toggleZone(4)"></div>
                             <div class="col-span-2 "><span>Старт</span></div>
                             <div class="col-span-2 text-end "><span id="z4SetTime">12:10</span></div>
                             <div class="col-span-3 "><span >Длит.(мин)</span></div> 
@@ -514,7 +514,7 @@ top-0 z-50 shadow-md  ">
                                 class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
                                 <div class="col-span-3 "><span id="z5Displey" class="text-lime-400">Зона 5</span></div>
                                 <div class="col-span-1 text-end ">
-                                    <input type="checkbox" id="z5Toggle" checked onchange="toggleZone(5)"></div>
+                                    <input class="accent-lime-400" type="checkbox" id="z5Toggle" checked onchange="toggleZone(5)"></div>
                                 <div class="col-span-2 "><span>Старт</span></div>
                                 <div class="col-span-2 text-end "><span id="z5SetTime">12:10</span></div>
                                 <div class="col-span-3 "><span >Длит.(мин)</span></div> 
@@ -527,7 +527,7 @@ top-0 z-50 shadow-md  ">
                                 class=" grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700">
                                     <div class="col-span-3 "><span id="z6Displey" class="text-lime-400">Зона 6</span></div>
                                     <div class="col-span-1 text-end ">
-                                        <input type="checkbox" id="z6Toggle" checked onchange="toggleZone(6)"></div>
+                                        <input class="accent-lime-400" type="checkbox" id="z6Toggle" checked onchange="toggleZone(6)"></div>
                                     <div class="col-span-2 "><span>Старт</span></div>
                                     <div class="col-span-2 text-end "><span id="z6SetTime">12:10</span></div>
                                     <div class="col-span-3 "><span >Длит.(мин)</span></div> 
@@ -640,8 +640,7 @@ top-0 z-50 shadow-md  ">
                         </div>
                         <div class="col-span-2 flex justify-center p-0.5">
                             <button  onclick="sendScheduleToSTM32()" class="py-0.5 px-2 rounded-xl bg-cyan-950/40 hover:bg-cyan-900/60 text-cyan-400 border-2 border-cyan-500 font-mono font-bold transition items-center">
-                                <!-- <i class="fa-solid fa-play"></i> -->
-                                <span class="text-[10px] items-center ">СОХРАНИТЬ</span> 
+                               <span class="text-[10px] items-center ">СОХРАНИТЬ</span> 
                             </button>
                         </div>
                     </div>
@@ -1362,10 +1361,10 @@ top-0 z-50 shadow-md  ">
                 bleBtnText.innerText = "Подключить";
             }
 
-            statusIndicator.className = "inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse";
-                statusText.innerText = "Подключено";
-                statusText.className = "text-emerald-400 text-[9px]";
-                bleBtnText.innerText = "Отключить";
+            // statusIndicator.className = "inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse";
+            //     statusText.innerText = "Подключено";
+            //     statusText.className = "text-emerald-400 text-[9px]";
+            //     bleBtnText.innerText = "Отключить";
         }
 
         async function sendRawCommand(cmdStr) {
