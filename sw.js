@@ -1,5 +1,5 @@
-// Название кэша приложения
-const CACHE_NAME = 'stm32-pwa-v4';
+// Название кэша приложения const CACHE_NAME = 'stm32-pwa-v4';
+const CACHE_NAME = 'stm32-pwa-v5';
 
 // Ресурсы для кэширования при первой установке те для автономной работы
 const ASSETS_TO_CACHE = [
