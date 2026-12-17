@@ -646,75 +646,73 @@ top-0 z-50 shadow-md  ">
                     </div>
                     
                     <div class="grid grid-cols-1 gap-1 px-2">
-                        <!-- Зона 1.1 -->
+                        <!-- Зона 1 настройки -->
                         <div class="text-[12px] bg-cyber-bg border border-cyber-border rounded-lg p-1 space-y-2 font-mono ">
                             <div class="grid grid-cols-4  border-b border-cyber-border pb-1 ">
-                                <label for="p1z1Activ" class="col-span-2 px-4">
-                                 <span id="p1z1Display" class="font-bold text-lime-400" >Зона 1.1 -(ВКЛ)-</span>
+                                <label for="z1ActivKey" class="col-span-2 px-4">
+                                 <span id="z1Display" class="font-bold text-lime-300 bg-lime-900 rounded-lg px-4" >Зона 1 -(ВКЛ)-</span>
                                 </label>
-                                <input type="checkbox"id="p1z1Activ" class="col-span-2  "  checked>
+                                <input type="checkbox"id="z1ActivKey" class="col-span-2  " checked onchange="setZoneBlock(1)">
                              </div>
-
-                            <div class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4 ">
+                            <div id="z1BlockTime" class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4 ">
                                 <div>
-                                    <label class="text-gray-200 ">Время включения</label>
+                                    <label class="text-gray-200">Время включения</label>
                                 </div>
                                 <div>
-                                 <input type="time" id="p1z1Time" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                 <input type="time" id="z1TimeIn" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                                 <div><label class="text-gray-200 ">Длит работы (мин)</label></div>
                                 <div>
-                                    <input type="number" id="p1z1Dur" value="30" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                    <input type="number" id="z1DurIn" value="30" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
-                                
                             </div>
                             
                         </div>
-
+                        <!-- Зона 2 настройки-->
                         <div class="text-[12px] bg-cyber-bg border border-cyber-border rounded-lg p-1 space-y-2 font-mono">
                             <div class="grid grid-cols-4  border-b border-cyber-border pb-1 ">
-                                <label for="p1z2Activ" class="col-span-2 px-4">
-                                 <span id="p1z2Display" class="font-bold text-lime-400" >Зона 1.2 -(ВКЛ)-</span>
+                                <label for="z2ActivKey" class="col-span-2 px-4">
+                                 <span id="z2Display" class="font-bold text-lime-300 bg-lime-900 rounded-lg px-4" >Зона 2 -(ВКЛ)-</span>
                                 </label>
-                                <input type="checkbox"id="p1z2Activ" class="col-span-2"  checked>
+                                <input type="checkbox"id="z2ActivKey" class="col-span-2"  checked onchange="setZoneBlock(2)">
                              </div>
                             
-                            <div class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4  ">
+                            <div id="z2BlockTime" class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4  ">
                                 <div>
                                     <label class="text-gray-200 ">Время включения</label>
                                 </div>
                                 <div>
-                                 <input type="time" id="p1z2Time" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                 <input type="time" id="z2TimeIn" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                                 <div><label class="text-gray-200 ">Длит работы (мин)</label></div>
                                 <div>
-                                    <input type="number" id="p1z2Dur" value="30" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                    <input type="number" id="z2DurIn" value="30" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                             </div>
                           
                         </div>
-
+                        <!-- Зона 3 настройки -->
                         <div class="text-[12px] bg-cyber-bg border border-cyber-border rounded-lg p-1 space-y-2 font-mono">
                             <div class="grid grid-cols-4  border-b border-cyber-border pb-1 ">
-                                <label for="p1z3Activ" class="col-span-2 px-4">
-                                 <span id="p1z1Display" class="font-bold text-lime-400" >Зона 1.3 -(ВКЛ)-</span>
+                                <label for="z3ActivKey" class="col-span-2 px-4">
+                                 <span id="z3Display" class="font-bold text-lime-300 bg-lime-900 rounded-lg px-4" >Зона 3 -(ВКЛ)-</span>
                                 </label>
-                                <input type="checkbox"id="p1z3Activ" class="col-span-2"  checked>
+                                <input type="checkbox"id="z3ActivKey" class="col-span-2"  checked onchange="setZoneBlock(3)">
                              </div>
-                            <div class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4  ">
+                            <div id="z3BlockTime" class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4  ">
                                 <div>
                                     <label class="text-gray-200 ">Время включения</label>
                                 </div>
                                 <div>
-                                 <input type="time" id="p1z3Time" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                 <input type="time" id="z3TimeIn" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                                 <div><label class="text-gray-200 ">Длит работы (мин)</label></div>
                                 <div>
-                                    <input type="number" id="p1z3Dur" value="30" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                    <input type="number" id="z3DurIn" value="30" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                             </div>
@@ -723,15 +721,15 @@ top-0 z-50 shadow-md  ">
                         <div class="flex font-bold text-lime-400 text-[12] justify-center ">
                             <span >Периоды работы</span>
                         </div>
-                        <!-- исправить id общий для всех зон -->
+                        <!-- периоды работы -->
                             <div class="flex justify-between gap-1 text-[12px] px-2">
-                                <label><input type="checkbox" id="p1z3d1" checked> ПН</label>
-                                <label><input type="checkbox" id="p1z3d2"> ВТ</label>
-                                <label><input type="checkbox" id="p1z3d3" checked> СР</label>
-                                <label><input type="checkbox" id="p1z3d4"> ЧТ</label>
-                                <label><input type="checkbox" id="p1z3d5" checked> ПТ</label>
-                                <label><input type="checkbox" id="p1z3d6"> СБ</label>
-                                <label><input type="checkbox" id="p1z3d0"> ВС</label>
+                                <label><input type="checkbox" id="p1day1"> ПН</label>
+                                <label><input type="checkbox" id="p1day2"> ВТ</label>
+                                <label><input type="checkbox" id="p1day3"> СР</label>
+                                <label><input type="checkbox" id="p1day4"> ЧТ</label>
+                                <label><input type="checkbox" id="p1day5"> ПТ</label>
+                                <label><input type="checkbox" id="p1day6"> СБ</label>
+                                <label><input type="checkbox" id="p1day0"> ВС</label>
                             </div>
                     </div>
                 </div>
@@ -754,22 +752,22 @@ top-0 z-50 shadow-md  ">
                         
                         <div class="text-[12px] bg-cyber-bg border border-cyber-border rounded-lg p-1 space-y-2 font-mono ">
                             <div class="grid grid-cols-4  border-b border-cyber-border pb-1 ">
-                                <label for="p2z1Activ" class="col-span-2 px-4">
-                                 <span id="p2z1Display" class="font-bold text-lime-400" >Зона 2.1 -(ВКЛ)-</span>
+                                <label for="z4ActivKey" class="col-span-2 px-4">
+                                 <span id="z4Display" class="font-bold text-lime-300 bg-lime-900 rounded-lg px-4" >Зона 4 -(ВКЛ)-</span>
                                 </label>
-                                <input type="checkbox"id="p2z1Activ" class="col-span-2"  checked>
+                                <input type="checkbox"id="z4ActivKey" class="col-span-2"  checked onchange="setZoneBlock(4)">
                              </div>
-                            <div class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4 ">
+                            <div  id="z4BlockTime" class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4 ">
                                 <div>
                                     <label class="text-gray-200 ">Время включения</label>
                                 </div>
                                 <div>
-                                 <input type="time" id="p2z1Time" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                 <input type="time" id="z4TimeIn" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                                 <div><label class="text-gray-200 ">Длит работы (мин)</label></div>
                                 <div>
-                                    <input type="number" id="p2z1Dur" value="30" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                    <input type="number" id="z4DurIn" value="30" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                             </div>
@@ -778,22 +776,22 @@ top-0 z-50 shadow-md  ">
 
                         <div class="text-[12px] bg-cyber-bg border border-cyber-border rounded-lg p-1 space-y-2 font-mono">
                             <div class="grid grid-cols-4  border-b border-cyber-border pb-1 ">
-                                <label for="p2z2Activ" class="col-span-2 px-4">
-                                 <span id="p1z2Display" class="font-bold text-lime-400" >Зона 2.2 -(ВКЛ)-</span>
+                                <label for="z5ActivKey" class="col-span-2 px-4">
+                                 <span id="z5Display" class="font-bold text-lime-300 bg-lime-900 rounded-lg px-4" >Зона 5 -(ВКЛ)-</span>
                                 </label>
-                                <input type="checkbox"id="p2z2Activ" class="col-span-2"  checked>
+                                <input type="checkbox"id="z5ActivKey" class="col-span-2"  checked onchange="setZoneBlock(5)">
                              </div>
-                            <div class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4  ">
+                            <div id="z5BlockTime" class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4  ">
                                 <div>
                                     <label class="text-gray-200 ">Время включения</label>
                                 </div>
                                 <div>
-                                 <input type="time" id="p2z2Time" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                 <input type="time" id="z5TimeIn" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                                 <div><label class="text-gray-200 ">Длит работы (мин)</label></div>
                                 <div>
-                                    <input type="number" id="p2z2Dur" value="30" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                    <input type="number" id="z5DurIn" value="30" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                             </div>
@@ -803,22 +801,22 @@ top-0 z-50 shadow-md  ">
 
                         <div class="text-[12px] bg-cyber-bg border border-cyber-border rounded-lg p-1 space-y-2 font-mono">
                             <div class="grid grid-cols-4  border-b border-cyber-border pb-1 ">
-                                <label for="p2z3Activ" class="col-span-2 px-4">
-                                 <span id="p2z3Display" class="font-bold text-lime-400" >Зона 2.3 -(ВКЛ)-</span>
+                                <label for="z6ActivKey" class="col-span-2 px-4">
+                                 <span id="z6Display" class="font-bold text-lime-300 bg-lime-900 rounded-lg px-4" >Зона 6 -(ВКЛ)-</span>
                                 </label>
-                                <input type="checkbox"id="p2z3Activ" class="col-span-2"  checked>
+                                <input type="checkbox"id="z6ActivKey" class="col-span-2"  checked onchange="setZoneBlock(6)">
                              </div>
-                            <div class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4  ">
+                            <div id="z6BlockTime" class="grid grid-cols-2 grid-rows-2 grid-flow-row gap-1 items-center pl-4  ">
                                 <div>
                                     <label class="text-gray-200 ">Время включения</label>
                                 </div>
                                 <div>
-                                 <input type="time" id="p2z3Time" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                 <input type="time" id="z6TimeIn" value="06:00" class=" w-full bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                                 <div><label class="text-gray-200 ">Длит работы (мин)</label></div>
                                 <div>
-                                    <input type="number" id="p2z3Dur" value="30" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
+                                    <input type="number" id="z6DurIn" value="30" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-2 py-1 text-white ">
                                 </div>
                                 
                             </div>
@@ -827,15 +825,15 @@ top-0 z-50 shadow-md  ">
                         <div>
                             <span class="flex font-bold text-lime-400 text-[12] justify-center ">Периоды работы</span>
                         </div>
-                        <!-- исправить id общий для всех зон -->
+                        <!-- периоды работы -->
                             <div class="flex justify-between gap-1 text-[12px] px-2">
-                                <label><input type="checkbox" id="p2z3d1" checked> ПН</label>
-                                <label><input type="checkbox" id="p2z3d2"> ВТ</label>
-                                <label><input type="checkbox" id="p2z3d3" checked> СР</label>
-                                <label><input type="checkbox" id="p2z3d4"> ЧТ</label>
-                                <label><input type="checkbox" id="p2z3d5" checked> ПТ</label>
-                                <label><input type="checkbox" id="p2z3d6"> СБ</label>
-                                <label><input type="checkbox" id="p2z3d0"> ВС</label>
+                                <label><input type="checkbox" id="p2Day1"> ПН</label>
+                                <label><input type="checkbox" id="p2Day2"> ВТ</label>
+                                <label><input type="checkbox" id="p2Day3"> СР</label>
+                                <label><input type="checkbox" id="p2Day4"> ЧТ</label>
+                                <label><input type="checkbox" id="p2Day5"> ПТ</label>
+                                <label><input type="checkbox" id="p2Day6"> СБ</label>
+                                <label><input type="checkbox" id="p2Day0"> ВС</label>
                             </div>
                     </div>
                 </div>
@@ -1000,11 +998,15 @@ top-0 z-50 shadow-md  ">
                             </div>
                             <div class=" flex justify-between">
                                 <label>
-                                    <input type="radio" id="modeWf_p1" name="modeWf1" value="1">
-                                    <span class="text-[11px]" >импульс.</span></label>
-                                <label>    
-                                <input type="radio" id="modeWf_sw1" name="modeWf1" value="0" checked>
-                                <span class="text-[11px]" >дискрет.</span></label>
+                                    <input class="accent-lime-600" type="radio" id="modeWf_p1" name="modeWf1" value="1" onchange="checkWaterFlow(1)">
+                                    <span id="wfDisplayImpuls1" class="text-[11px]" >импульс</span>
+                                </label>
+                                <label> 
+                                <input  class="accent-lime-600"  type="radio" id="modeWf_sw1" name="modeWf1" value="0" checked onchange="checkWaterFlow(1)">
+                                    <span id="wfDisplayDiscret1" class="text-[10px] text-lime-200 bg-lime-800 rounded-lg px-1.5" >
+                                    дискрет</span>
+                                </label>
+                            
                             </div>
                               <div class=" col-span-2 pt-2" >
                                 <button onclick="savePumpConfig()" class="w-full py-3.5 px-4 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-400 border border-amber-500/50 font-mono font-bold text-xs  flex items-center justify-center gap-2 transition btn-active touch-target-lg">
@@ -1087,11 +1089,14 @@ top-0 z-50 shadow-md  ">
                             </div>
                             <div class=" flex justify-between">
                                 <label>
-                                    <input type="radio" id="modeWf_p2" name="modeWf2" value="1">
-                                    <span class="text-[11px]" >импульс.</span></label>
+                                    <input class="accent-lime-600" type="radio" id="modeWf_p2" name="modeWf2" value="1" onchange="checkWaterFlow(2)">
+                                    <span id="wfDisplayImpuls2" class="text-[11px]" >импульс</span>
+                                </label>
                                 <label>    
-                                <input type="radio" id="modeWf_sw2" name="modeWf2" value="0" checked>
-                                <span class="text-[11px]" >дискрет.</span></label>
+                                <input class="accent-lime-600" type="radio" id="modeWf_sw2" name="modeWf2" value="0" checked onchange="checkWaterFlow(2)">
+                                <span id="wfDisplayDiscret2" class="text-[10px] text-lime-200 bg-lime-800 rounded-lg px-1.5" >
+                                    дискрет</span>
+                                </label>
                             </div>
                               <div class=" col-span-2 pt-2" >
                                 <button onclick="savePumpConfig()" class="w-full py-3.5 px-4 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-400 border border-amber-500/50 font-mono font-bold text-xs  flex items-center justify-center gap-2 transition btn-active touch-target-lg">
@@ -1511,6 +1516,34 @@ top-0 z-50 shadow-md  ">
         }
  
         //========================================== 
+// изменение цвета на  зонах полива в настройках расписания
+        function setZoneBlock(zoneNumb){
+            const toggle = document.getElementById(`z${zoneNumb}ActivKey`);  //получаем состояние переключателя
+            const display =document.getElementById(`z${zoneNumb}Display`); 
+            const blockZone=document.getElementById(`z${zoneNumb}BlockTime`);
+            if (toggle.checked) {
+                display.innerText = "Зона "+`${zoneNumb}`+"-(ВКЛ)-";
+                display.className = "text-[12px] font-bold text-lime-300 bg-lime-900 rounded-lg px-4";
+                blockZone.classList.remove('hidden'); //показать 
+            } else{
+                display.innerText ="Зона "+`${zoneNumb}`+"-(ВЫКЛ)-";
+                display.className = "text-[12px] font-bold text-red-300 bg-red-900 rounded-lg px-3";
+                blockZone.classList.add('hidden'); //скрыть
+            }
+        }
+// изменение цвета на  переключателе датчика протока в настройках
+        function checkWaterFlow(pumpNum){
+            const toggle = document.getElementById(`modeWf_p${pumpNum}`); 
+            const switchDisplay=document.getElementById(`wfDisplayDiscret${pumpNum}`);
+            const impulsDisplay=document.getElementById(`wfDisplayImpuls${pumpNum}`);
+            if(toggle.checked){
+                impulsDisplay.className="text-[10px] text-lime-200 bg-lime-800 rounded-lg px-1.5";
+                switchDisplay.className="text-[10px] ";
+            } else{
+                impulsDisplay.className="text-[10px] ";
+                switchDisplay.className="text-[10px] text-lime-200 bg-lime-800 rounded-lg px-1.5";
+            }
+        }
 //изменение цвета полей в настройках передача АТ команды waterFlowy_1_ActivKey
         function setColorControlP(pumpNum,sensNum){
             let toggle=null;
@@ -1530,7 +1563,7 @@ top-0 z-50 shadow-md  ">
                         DisplayText=document.getElementById(`findWater_${pumpNum}_displayText`);
                 break;
             }
-// console.log(toggle.checked);
+                // console.log(toggle.checked);
 
             if (toggle.checked) {
                 DisplayStatus.innerText="-(ВКЛ)-";
@@ -1542,7 +1575,7 @@ top-0 z-50 shadow-md  ">
                 DisplayStatus.className="text-[11px] font-mono text-red-200 uppercase bg-red-800 rounded-xl";
                 DisplayText.className="text-[10px] font-mono text-red-400 uppercase ";
                     
-                //дописать AT команды        
+                     
             }
             
         }
@@ -1573,7 +1606,7 @@ top-0 z-50 shadow-md  ">
 
         }
 
-//  изменение цвета  блока зон полива
+//  изменение цвета  блока зон полива на главном экране
         function toggleZone(zoneNumb){
     const toggle = document.getElementById(`z${zoneNumb}Toggle`);  //получаем состояние переключателя
     const displayZone = document.getElementById(`z${zoneNumb}Displey`); 
@@ -1591,7 +1624,9 @@ top-0 z-50 shadow-md  ">
                 //sendRawCommand(`AT+PUMP${pumpNum}=AUTO`);
             }
   }
-//=======================
+
+
+  //=======================
 
 // изменение цвета и отправки команды для реле насоса
         function togglePumpControlMode(pumpNum) {
