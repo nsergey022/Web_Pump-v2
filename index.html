@@ -1519,16 +1519,22 @@ top-0 z-50 shadow-md  ">
 // изменение цвета на  зонах полива в настройках расписания
         function setZoneBlock(zoneNumb){
             const toggle = document.getElementById(`z${zoneNumb}ActivKey`);  //получаем состояние переключателя
-            const display =document.getElementById(`z${zoneNumb}Display`); 
-            const blockZone=document.getElementById(`z${zoneNumb}BlockTime`);
+            const display =document.getElementById(`z${zoneNumb}Display`);  
+            const blockZone=document.getElementById(`z${zoneNumb}BlockTime`); 
+            const blockControl=document.getElementById(`z${zoneNumb}Block`);
+            const keyToggle=document.getElementById(`z${zoneNumb}Toggle`);
             if (toggle.checked) {
                 display.innerText = "Зона "+`${zoneNumb}`+"-(ВКЛ)-";
                 display.className = "text-[12px] font-bold text-lime-300 bg-lime-900 rounded-lg px-4";
                 blockZone.classList.remove('hidden'); //показать 
+                blockControl.classList.remove('hidden'); //показать на главном экране зону полива
+                keyToggle.disabled = false;  //снять блокировку кнопки
             } else{
                 display.innerText ="Зона "+`${zoneNumb}`+"-(ВЫКЛ)-";
                 display.className = "text-[12px] font-bold text-red-300 bg-red-900 rounded-lg px-3";
                 blockZone.classList.add('hidden'); //скрыть
+                blockControl.classList.add('hidden'); //на главном экране зону полива
+                keyToggle.disabled = true;  //установить блокировку кнопки
             }
         }
 // изменение цвета на  переключателе датчика протока в настройках
