@@ -929,85 +929,90 @@ top-0 z-50 shadow-md  ">
                                 <h3 class="text-xs font-mono font-bold text-cyan-400 uppercase ">насос 1: настройки</h3>
                             </div>
                             <div class="flex justify-between pt-1.5" >
-                                 <span  id="sensor_1_displayText"class="text-[11px] font-mono text-lime-400 uppercase ">датчик давления</span>
-                                 <span id="sensor_1_displayStatus" class="text-[11px] font-mono text-lime-400 uppercase ">-(ВКЛ)-</span>
+                                 <span  id="sensor_1_displayText"class="text-[11px] font-mono text-lime-400 uppercase ">режим управления</span>
+                                 <!-- <span id="sensor_1_displayStatus" class="text-[11px] font-mono text-lime-400 uppercase ">-(ВКЛ)-</span> -->
                             </div>
-                            <div class=" flex justify-center  ">
-                                <input type="checkbox"id="sensor_1_ActivKey"  checked onchange="hideBlock(1)">
+                            <div class=" flex justify-between pb-2 ">
+                                <!-- <input type="checkbox"id="sensor_1_ActivKey"  checked onchange="hideBlock(1)"> -->
+                                <label class="pl-2">
+                                    <input class="accent-lime-600 " type="radio" id="modeControlP1" name="modeControl" value="1" checked onchange="checkControlPress(1)">
+                                    <span id="controlDisplaySensor1" class="px-1 text-[10px] text-lime-200 bg-lime-800 rounded-lg " >ДАТЧИК</span>
+                                </label>
+                                <label class="pr-1"> 
+                                <input  class="accent-lime-600"  type="radio" id="modeControlR1" name="modeControl" value="0"  onchange="checkControlPress(1)">
+                                    <span id="controlDisplayRele1" class="px-1 text-[10px] " >
+                                    РЕЛЕ</span>
+                                </label>
                             </div>
                             
-                            <div class=" hiddenBlockSetP1 flex justify-between pt-1.5 ">
+                            <div class=" blockSetP1 flex justify-between pt-1.5 ">
                                 <span class="text-[11px] font-mono text-gray-300 uppercase ">Верхнее давление</span>
                                 <span class="text-[9px] font-mono text-cyan-300 ">Bar</span>
                             </div>
-                            <div class="hiddenBlockSetP1 ">
+                            <div class="blockSetP1 ">
                                 <input type="number" id="p1MaxInput" min="0.5" max="5.0" step="0.1" value="3.5" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
                             </div>
-                            <div class="hiddenBlockSetP1 flex justify-between pt-1.5 ">
+                            <div class="blockSetP1 flex justify-between pt-1.5 ">
                                 <span class="text-[11px] font-mono text-gray-300 uppercase ">Нижнее давление</span>
                                 <span class="text-[9px] font-mono text-cyan-300 ">Bar</span>
                             </div>
-                            <div class="hiddenBlockSetP1">
+                            <div class="blockSetP1">
                                 <input type="number" id="p1MinInput" min="0.2" max="4.0" step="0.1" value="1.5" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
                             </div>
-                            <div class="hiddenBlockSetP1 flex justify-between pt-1.5 ">
+                            <div class="blockSetP1 flex justify-between pt-1.5 ">
                                 <span class="text-[10px] font-mono text-gray-300 uppercase "> Предельное давление</span>
                                 <span class="text-[9px] font-mono text-cyan-300 ">Bar</span>
                             </div>
-                            <div class="hiddenBlockSetP1">
+                            <div class="blockSetP1">
                                 <input type="number" id="p1LimitInput" min="2.0" max="6.0" step="0.1" value="5.0" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
                             </div>
-                            <div class="hiddenBlockSetP1 flex justify-between pt-1.5">
-                                <span class="text-[9px] font-mono text-gray-300 uppercase ">давление поиска воды</span>
-                                <span class="text-[9px] font-mono text-cyan-300 ">Bar</span>
-                            </div>
-                            <div class="hiddenBlockSetP1">
-                                <input type="number" id="p1FindWaterInput" min="0.1" max="2.0" step="0.1" value="0.2" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
-                            </div>
-                           
-                            <div class="hiddenBlockSetP1 flex justify-between pt-1.5">
-                                <span class="text-[11px] font-mono text-gray-300 uppercase ">время поиска воды</span> 
-                                <span class="text-[10px] font-mono text-gray-300 ">сек</span>
-                            </div>
-                            <div class="hiddenBlockSetP1">
-                                <input type="number" id="t1FindInput" min="1" max="60" step="1" value="15" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
-                            </div>
-                            <div class="flex justify-between pt-1.5">
-                                <span id="waterFlowy_1_displayText" class="text-[11px] font-mono text-lime-400 uppercase ">Датчик протока</span>
-                                <span id="waterFlowy_1_displayStatus" class="text-[11px] font-mono text-lime-400 uppercase ">-(ВКЛ)-</span>
-                            </div>
-                            <div class=" flex justify-center">
-                                <input type="checkbox"id="waterFlowy_1_ActivKey"  checked onchange="setColorControlP(1,1)">
-                            </div>
-                            <div class="flex justify-between pt-1.5">
-                                <span id="relayPres_1_displayText" class="text-[11px] font-mono text-lime-400 uppercase ">реле давления</span>
-                                <span id="relayPres_1_displayStatus" class="text-[11px] font-mono text-lime-400 uppercase ">-(ВКЛ)-</span>
-                            </div>
-                            <div class=" flex justify-center">
-                                <input type="checkbox"id="relayPres_1_ActivKey" checked onchange="setColorControlP(1,2)"> 
-                            </div>
-                            <div class="flex justify-between pt-1.5">
+                            <!-- поиск воды -->
+                            <div class="flex justify-between pt-1.5 ">
                                 <span id="findWater_1_displayText" class="text-[11px] font-mono text-lime-400 uppercase ">поиск воды</span>
                                 <span id="findWater_1_displayStatus" class="text-[11px] font-mono text-lime-400 uppercase ">-(ВКЛ)-</span>
                             </div>
+                            <div class=" flex justify-center ">
+                                <input type="checkbox" id="findWater_1_ActivKey" checked onchange="setFindWater(1)">
+                            </div>
+                            <div class="BlockSetFindWater1  flex justify-end pt-1.5">
+                                <span class="text-[10px] font-mono text-gray-300 uppercase  pr-2 ">давление поиска</span>
+                                <span class="text-[9px] font-mono text-cyan-300 ">Bar</span>
+                            </div>
+                            <div class="BlockSetFindWater1 ">
+                                <input type="number" id="p1FindWaterInput" min="0.1" max="2.0" step="0.1" value="0.2" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
+                            </div>
+
+                            <div class="BlockSetFindWater1  flex justify-end pt-1.5 ">
+                                <span class="text-[11px] font-mono text-gray-300 uppercase pr-4">время поиска </span> 
+                                <span class="text-[10px] font-mono text-gray-300 ">сек</span>
+                            </div>
+                            <div class="BlockSetFindWater1">
+                                <input type="number" id="t1FindInput" min="1" max="60" step="1" value="15" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
+                            </div>
+                            <!-- Датчик протока активация-->
+                            <div class="flex justify-between pt-1.5">
+                                <span id="sensFlwDispTxt1" class="text-[11px] font-mono text-lime-400 uppercase ">Датчик протока</span>
+                                <span id="sensFlwDispStat1" class="text-[11px] font-mono text-lime-400 uppercase ">-(ВКЛ)-</span>
+                            </div>
                             <div class=" flex justify-center">
-                                <input type="checkbox" id="findWater_1_ActivKey" checked onchange="setColorControlP(1,3)">
+                                <input type="checkbox"id="sensFlwActivKey1"  checked onchange="setAckivSensorFlow(1)">
                             </div>
-                            <div>
-                                <span class="text-[11px] font-mono text-lime-400 uppercase ">тип датчика протока</span>
+                            <!-- тип датчика протока -->
+                            <div class="blockSensorFlow1 ">
+                                <span class="text-[11px] font-mono  uppercase ">тип датчика</span>
                             </div>
-                            <div class=" flex justify-between">
+                            <div class="blockSensorFlow1 flex justify-between ">
                                 <label>
-                                    <input class="accent-lime-600" type="radio" id="modeWf_p1" name="modeWf1" value="1" onchange="checkWaterFlow(1)">
+                                    <input class="accent-lime-600" type="radio" id="modeWf_p1" name="modeWf1" value="1" onchange="setSensorFlow(1)">
                                     <span id="wfDisplayImpuls1" class="text-[11px]" >импульс</span>
                                 </label>
                                 <label> 
-                                <input  class="accent-lime-600"  type="radio" id="modeWf_sw1" name="modeWf1" value="0" checked onchange="checkWaterFlow(1)">
+                                <input  class="accent-lime-600"  type="radio" id="modeWf_sw1" name="modeWf1" value="0" checked onchange="setSensorFlow(1)">
                                     <span id="wfDisplayDiscret1" class="text-[10px] text-lime-200 bg-lime-800 rounded-lg px-1.5" >
                                     дискрет</span>
                                 </label>
-                            
                             </div>
+                            <!-- Сохранить настройки -->
                               <div class=" col-span-2 pt-2" >
                                 <button onclick="savePumpConfig()" class="w-full py-3.5 px-4 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-400 border border-amber-500/50 font-mono font-bold text-xs  flex items-center justify-center gap-2 transition btn-active touch-target-lg">
                                    <i class="fa-solid fa-floppy-disk text-[20px]"></i> 
@@ -1015,6 +1020,7 @@ top-0 z-50 shadow-md  ">
                                 </button>
                               </div>
                         </div>
+
                         <!--  настройки для насоса 2  -->
                         <div class=" grid grid-cols-2 gap-1 bg-cyber-bg p-2 rounded-lg border border-indigo-600">
                             <div class="col-span-2 flex justify-center">
@@ -1089,11 +1095,11 @@ top-0 z-50 shadow-md  ">
                             </div>
                             <div class=" flex justify-between">
                                 <label>
-                                    <input class="accent-lime-600" type="radio" id="modeWf_p2" name="modeWf2" value="1" onchange="checkWaterFlow(2)">
+                                    <input class="accent-lime-600" type="radio" id="modeWf_p2" name="modeWf2" value="1" onchange="setSensorFlow(2)">
                                     <span id="wfDisplayImpuls2" class="text-[11px]" >импульс</span>
                                 </label>
                                 <label>    
-                                <input class="accent-lime-600" type="radio" id="modeWf_sw2" name="modeWf2" value="0" checked onchange="checkWaterFlow(2)">
+                                <input class="accent-lime-600" type="radio" id="modeWf_sw2" name="modeWf2" value="0" checked onchange="setSensorFlow(2)">
                                 <span id="wfDisplayDiscret2" class="text-[10px] text-lime-200 bg-lime-800 rounded-lg px-1.5" >
                                     дискрет</span>
                                 </label>
@@ -1516,7 +1522,10 @@ top-0 z-50 shadow-md  ">
         }
  
         //========================================== 
-// изменение цвета на  зонах полива в настройках расписания
+
+
+
+        // изменение цвета на  зонах полива в настройках расписания
         function setZoneBlock(zoneNumb){
             const toggle = document.getElementById(`z${zoneNumb}ActivKey`);  //получаем состояние переключателя
             const display =document.getElementById(`z${zoneNumb}Display`);  
@@ -1537,61 +1546,134 @@ top-0 z-50 shadow-md  ">
                 keyToggle.disabled = true;  //установить блокировку кнопки
             }
         }
-// изменение цвета на  переключателе датчика протока в настройках
-        function checkWaterFlow(pumpNum){
-            const toggle = document.getElementById(`modeWf_p${pumpNum}`); 
-            const switchDisplay=document.getElementById(`wfDisplayDiscret${pumpNum}`);
-            const impulsDisplay=document.getElementById(`wfDisplayImpuls${pumpNum}`);
-            if(toggle.checked){
-                impulsDisplay.className="text-[10px] text-lime-200 bg-lime-800 rounded-lg px-1.5";
-                switchDisplay.className="text-[10px] ";
-            } else{
-                impulsDisplay.className="text-[10px] ";
-                switchDisplay.className="text-[10px] text-lime-200 bg-lime-800 rounded-lg px-1.5";
-            }
-        }
-//изменение цвета полей в настройках передача АТ команды waterFlowy_1_ActivKey
-        function setColorControlP(pumpNum,sensNum){
-            let toggle=null;
-            let DisplayStatus=null;
-            let DisplayText=null;
-            switch(sensNum){
-                case 1: toggle = document.getElementById(`waterFlowy_${pumpNum}_ActivKey`); //получаем состояние переключателя
-                        DisplayStatus = document.getElementById(`waterFlowy_${pumpNum}_displayStatus`); 
-                        DisplayText=document.getElementById(`waterFlowy_${pumpNum}_displayText`);
-                break;
-                case 2: toggle = document.getElementById(`relayPres_${pumpNum}_ActivKey`); //получаем состояние переключателя
-                        DisplayStatus = document.getElementById(`relayPres_${pumpNum}_displayStatus`); 
-                        DisplayText=document.getElementById(`relayPres_${pumpNum}_displayText`);
-                break;
-                case 3: toggle = document.getElementById(`findWater_${pumpNum}_ActivKey`); //получаем состояние переключателя
-                        DisplayStatus = document.getElementById(`findWater_${pumpNum}_displayStatus`); 
-                        DisplayText=document.getElementById(`findWater_${pumpNum}_displayText`);
-                break;
-            }
-                // console.log(toggle.checked);
-
+// активация датчика протока   
+        function setAckivSensorFlow(pumpNum){
+            toggle = document.getElementById(`sensFlwActivKey${pumpNum}`); //получаем состояние переключателя
+            DisplayStatus = document.getElementById(`sensFlwDispStat${pumpNum}`); 
+            DisplayText =document.getElementById(`sensFlwDispTxt${pumpNum}`);
+            const hiddenBlock =document.querySelectorAll(`.blockSensorFlow${pumpNum}`); //находим все классы с нужным именем
+           
             if (toggle.checked) {
                 DisplayStatus.innerText="-(ВКЛ)-";
                 DisplayStatus.className="text-[11px] font-mono text-lime-400 uppercase ";
                 DisplayText.className="text-[11px] font-mono text-lime-400 uppercase ";
+                for (let i = 0; i < hiddenBlock.length; i++) {
+                        hiddenBlock[i].classList.remove('hidden'); //показать 
+                        } 
                 
             } else {
                 DisplayStatus.innerText="-(ВЫКЛ)-";
                 DisplayStatus.className="text-[11px] font-mono text-red-200 uppercase bg-red-800 rounded-xl";
                 DisplayText.className="text-[10px] font-mono text-red-400 uppercase ";
-                    
-                     
+                for (let i = 0; i < hiddenBlock.length; i++) {
+                        hiddenBlock[i].classList.add('hidden'); //скрыть
+                        } 
             }
-            
+        }
+        // изменение цвета на  переключателе датчика протока в настройках
+        function setSensorFlow(pumpNum){
+            const toggle = document.getElementById(`modeWf_p${pumpNum}`); 
+            const switchDisplay=document.getElementById(`wfDisplayDiscret${pumpNum}`);
+            const impulsDisplay=document.getElementById(`wfDisplayImpuls${pumpNum}`);
+            if(toggle.checked){
+                impulsDisplay.className="text-[10px] px-1.5 text-lime-200 bg-lime-800 rounded-lg ";
+                switchDisplay.className="text-[10px] ";
+            } else{
+                impulsDisplay.className="text-[10px] ";
+                switchDisplay.className="text-[10px] px-1.5 text-lime-200 bg-lime-800 rounded-lg ";
+            }
         }
 
-// показ и скрытие блоков уставок давления в настройках
+        // изменение цвета полей в настройках передача АТ команды 
+        // function setColorControlP(pumpNum,sensNum){
+        //     let toggle=null;
+        //     let DisplayStatus=null;
+        //     let DisplayText=null;
+        //     switch(sensNum){
+        //         case 1: toggle = document.getElementById(`waterFlowy_${pumpNum}_ActivKey`); //получаем состояние переключателя
+        //                 DisplayStatus = document.getElementById(`waterFlowy_${pumpNum}_displayStatus`); 
+        //                 DisplayText=document.getElementById(`waterFlowy_${pumpNum}_displayText`);
+        //         break;
+        //         case 2: toggle = document.getElementById(`relayPres_${pumpNum}_ActivKey`); //получаем состояние переключателя
+        //                 DisplayStatus = document.getElementById(`relayPres_${pumpNum}_displayStatus`); 
+        //                 DisplayText=document.getElementById(`relayPres_${pumpNum}_displayText`);
+        //         break;
+        //         // case 3: toggle = document.getElementById(`findWater_${pumpNum}_ActivKey`); //получаем состояние переключателя
+        //         //         DisplayStatus = document.getElementById(`findWater_${pumpNum}_displayStatus`); 
+        //         //         DisplayText=document.getElementById(`findWater_${pumpNum}_displayText`);
+
+        //         // break;
+        //     }
+        //         // console.log(toggle.checked);
+
+        //     if (toggle.checked) {
+        //         DisplayStatus.innerText="-(ВКЛ)-";
+        //         DisplayStatus.className="text-[11px] font-mono text-lime-400 uppercase ";
+        //         DisplayText.className="text-[11px] font-mono text-lime-400 uppercase ";
+                
+        //     } else {
+        //         DisplayStatus.innerText="-(ВЫКЛ)-";
+        //         DisplayStatus.className="text-[11px] font-mono text-red-200 uppercase bg-red-800 rounded-xl";
+        //         DisplayText.className="text-[10px] font-mono text-red-400 uppercase ";
+                    
+                     
+        //     }
+            
+        // }
+
+        //переключение между режимами управления датчик давления или реле и показ/скрытие блока уставок
+        function checkControlPress(pumpNum){
+            const toggle = document.getElementById(`modeControlP${pumpNum}`); 
+            const sensorDisplay=document.getElementById(`controlDisplaySensor${pumpNum}`);
+            const releDisplay=document.getElementById(`controlDisplayRele${pumpNum}`);
+            const hiddenBlockSetP =document.querySelectorAll(`.blockSetP${pumpNum}`); //находим все классы с нужным именем
+
+            if(toggle.checked){
+                sensorDisplay.className="px-1 text-[10px] text-lime-200 bg-lime-800 rounded-lg  ";
+                releDisplay.className=" px-1 text-[10px]  ";
+                for (let i = 0; i < hiddenBlockSetP.length; i++) {
+                        hiddenBlockSetP[i].classList.remove('hidden'); //показать 
+                        } 
+            } else{
+                sensorDisplay.className="px-1 text-[10px] ";
+                releDisplay.className="px-1 text-[10px]  text-lime-200 bg-lime-800 rounded-lg ";
+                for (let i = 0; i < hiddenBlockSetP.length; i++) {
+                        hiddenBlockSetP[i].classList.add('hidden'); //скрыть
+                        } 
+            }
+
+        }
+        // показ и скрытие блока поиска воды
+        function setFindWater(pumpNum){
+          toggle = document.getElementById(`findWater_${pumpNum}_ActivKey`); //получаем состояние переключателя
+          DisplayStatus = document.getElementById(`findWater_${pumpNum}_displayStatus`); 
+          DisplayText=document.getElementById(`findWater_${pumpNum}_displayText`);
+          const hiddenBlockSetP =document.querySelectorAll(`.BlockSetFindWater${pumpNum}`); //находим все классы с нужным именем
+            
+           if(toggle.checked){
+                DisplayStatus.innerText="-(ВКЛ)-";
+                DisplayStatus.className="text-[11px] font-mono text-lime-400 uppercase ";
+                DisplayText.className="text-[11px] font-mono text-lime-400 uppercase ";
+                for (let i = 0; i < hiddenBlockSetP.length; i++) {
+                        hiddenBlockSetP[i].classList.remove('hidden'); //показать 
+                        } 
+             } else {
+                DisplayStatus.innerText="-(ВЫКЛ)-";
+                DisplayStatus.className="text-[11px] font-mono text-red-200 uppercase bg-red-800 rounded-xl";
+                DisplayText.className="text-[10px] font-mono text-red-400 uppercase ";
+                for (let i = 0; i < hiddenBlockSetP.length; i++) {
+                        hiddenBlockSetP[i].classList.add('hidden'); //скрыть
+                        } 
+             }
+
+        }
+
+        // показ и скрытие блоков уставок давления в настройках
         function hideBlock(pumpNum){
             const toggle = document.getElementById(`sensor_${pumpNum}_ActivKey`); //получаем состояние переключателя
             const sensorDisplayStatus = document.getElementById(`sensor_${pumpNum}_displayStatus`);
             const sensorDisplayText = document.getElementById(`sensor_${pumpNum}_displayText`);
-            const hiddenBlockSetP =document.querySelectorAll(`.hiddenBlockSetP${pumpNum}`); //находим все классы с нужным именем
+            const hiddenBlockSetP =document.querySelectorAll(`.blockSetP${pumpNum}`); //находим все классы с нужным именем
             //если чек бокс выбран то меняем цвет на зеленый и показ настройки давления
             if (toggle.checked) {
                 sensorDisplayStatus.innerText="-(ВКЛ)-";
@@ -1607,21 +1689,21 @@ top-0 z-50 shadow-md  ">
                     for (let i = 0; i < hiddenBlockSetP.length; i++) {
                         hiddenBlockSetP[i].classList.add('hidden'); //скрыть
                         } 
-                //дописать AT команды        
+                  
             }
 
         }
 
-//  изменение цвета  блока зон полива на главном экране
+        //  изменение цвета  блока зон полива на главном экране
         function toggleZone(zoneNumb){
-    const toggle = document.getElementById(`z${zoneNumb}Toggle`);  //получаем состояние переключателя
-    const displayZone = document.getElementById(`z${zoneNumb}Displey`); 
-    const displayBlok = document.getElementById(`z${zoneNumb}Block`);
+        const toggle = document.getElementById(`z${zoneNumb}Toggle`);  //получаем состояние переключателя
+        const displayZone = document.getElementById(`z${zoneNumb}Displey`); 
+        const displayBlok = document.getElementById(`z${zoneNumb}Block`);
 
-    if (toggle.checked) {
-        displayZone.innerText = "Зона 1";
-        displayZone.className = "text-lime-400";
-        displayBlok.className = "grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700";
+         if (toggle.checked) {
+                displayZone.innerText = "Зона 1";
+                displayZone.className = "text-lime-400";
+                displayBlok.className = "grid grid-cols-4 grid-rows-3 py-1.5 px-1 text-slate-300 font-bold transition border border-slate-800 rounded-lg bg-slate-700";
                 //sendRawCommand(`AT+PUMP${pumpNum}=RELAY`);
             } else {
                 displayZone.innerText = "Зона 1 (стоп)";
@@ -1634,7 +1716,7 @@ top-0 z-50 shadow-md  ">
 
   //=======================
 
-// изменение цвета и отправки команды для реле насоса
+        // изменение цвета и отправки команды для реле насоса
         function togglePumpControlMode(pumpNum) {
             const toggle = document.getElementById(`p${pumpNum}RelayModeToggle`);
             const label = document.getElementById(`p${pumpNum}ModeLabel`);
