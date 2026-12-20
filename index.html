@@ -409,6 +409,7 @@ top-0 z-50 shadow-md  ">
                                         </div>
                         </div>
                     
+
                         <!-- общий блок телеметрии 2 -->
      <div class="grid grid-cols-3 gap-0.5 ">
          <!-- блок контроля давления 2 -->
@@ -913,6 +914,55 @@ top-0 z-50 shadow-md  ">
                     </div>
                 </div> -->
 
+<!-- ============================= -->
+
+<!-- пример 3 -->
+<!-- <table class="w-full border-collapse text-left text-sm">
+    <tbody class="divide-y divide-slate-200">
+      <tr data-row-id="22" class="group transition-colors">
+        <td class="p-0 align-top">
+          <div class="grid grid-cols-2  grid-rows-[1fr] opacity-100 transition-[grid-template-rows,opacity] duration-300 ease-out group-data-[collapsed=true]:grid-rows-[0fr] group-data-[collapsed=true]:opacity-0">
+            <div class="overflow-hidden">
+              <div class="px-4 py-3 font-medium">Строка 2</div>
+            </div>
+            <div class="overflow-hidden">
+                <div class="px-4 py-3 text-slate-300">Значение B</div>
+              </div>
+          </div>
+        </td>
+        <td class="p-0 align-top">
+          <div class="grid grid-rows-[1fr] opacity-100 transition-[grid-template-rows,opacity] duration-300 ease-out group-data-[collapsed=true]:grid-rows-[0fr] group-data-[collapsed=true]:opacity-0">
+            <div class="overflow-hidden">
+              <div class="px-4 py-3 text-slate-300">Значение c</div>
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr data-row-id="23" class="group transition-colors">
+        <td class="p-0 align-top">
+          <div class="grid grid-cols-2  grid-rows-[1fr] opacity-100 transition-[grid-template-rows,opacity] duration-300 ease-out group-data-[collapsed=true]:grid-rows-[0fr] group-data-[collapsed=true]:opacity-0">
+            <div class="overflow-hidden">
+              <div class="px-4 py-3 font-medium">Строка 3</div>
+            </div>
+            <div class="overflow-hidden">
+                <div class="px-4 py-3 text-slate-300">Значение c</div>
+              </div>
+          </div>
+        </td>
+        <td class="p-0 align-top">
+          <div class="grid grid-rows-[1fr] opacity-100 transition-[grid-template-rows,opacity] duration-300 ease-out group-data-[collapsed=true]:grid-rows-[0fr] group-data-[collapsed=true]:opacity-0">
+            <div class="overflow-hidden">
+              <div class="px-4 py-3 text-slate-300">Значение c</div>
+            </div>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>  -->
+<!-- ============================== -->
+
+
+
                 <!-- настройки пределов давления -->
                 <div class="bg-cyber-panel p-4 border border-cyber-border rounded-xl  shadow-xl space-y-0.5">
                     <div class="border-b border-cyber-border/60 pb-2.5 flex items-center justify-between">
@@ -920,7 +970,6 @@ top-0 z-50 shadow-md  ">
                             <i class="fa-solid fa-sliders text-amber-400"></i> Насторйки контроллера полива
                         </h2>
                     </div>
-
                     <div class="space-y-4">
                         <!-- настройки для насоса 1 -->
                         <div class=" grid grid-cols-2 gap-1 bg-cyber-bg p-2 rounded-lg border border-indigo-600">
@@ -933,37 +982,36 @@ top-0 z-50 shadow-md  ">
                                  <!-- <span id="sensor_1_displayStatus" class="text-[11px] font-mono text-lime-400 uppercase ">-(ВКЛ)-</span> -->
                             </div>
                             <div class=" flex justify-between pb-2 ">
-                                <!-- <input type="checkbox"id="sensor_1_ActivKey"  checked onchange="hideBlock(1)"> -->
                                 <label class="pl-2">
-                                    <input class="accent-lime-600 " type="radio" id="modeControlP1" name="modeControl" value="1" checked onchange="checkControlPress(1)">
+                                    <input class="accent-lime-600 " type="radio" id="modeControlP1" name="modeControl" value="1" checked onchange="btnModeControl(1)">
                                     <span id="controlDisplaySensor1" class="px-1 text-[10px] text-lime-200 bg-lime-800 rounded-lg " >ДАТЧИК</span>
                                 </label>
                                 <label class="pr-1"> 
-                                <input  class="accent-lime-600"  type="radio" id="modeControlR1" name="modeControl" value="0"  onchange="checkControlPress(1)">
+                                <input  class="accent-lime-600"  type="radio" id="modeControlR1" name="modeControl" value="0"  onchange="btnModeControl(1)">
                                     <span id="controlDisplayRele1" class="px-1 text-[10px] " >
                                     РЕЛЕ</span>
                                 </label>
                             </div>
                             
-                            <div class=" blockSetP1 flex justify-between pt-1.5 ">
+                            <div class=" blockSetP1 flex justify-between pt-1.5 transition-all duration-700 ease-out opacity-100 translate-y-0 visible  ">
                                 <span class="text-[11px] font-mono text-gray-300 uppercase ">Верхнее давление</span>
                                 <span class="text-[9px] font-mono text-cyan-300 ">Bar</span>
                             </div>
-                            <div class="blockSetP1 ">
+                            <div class="blockSetP1  transition-all duration-700 ease-out opacity-100 translate-y-0 visible  ">
                                 <input type="number" id="p1MaxInput" min="0.5" max="5.0" step="0.1" value="3.5" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
                             </div>
-                            <div class="blockSetP1 flex justify-between pt-1.5 ">
+                            <div class="blockSetP1 flex justify-between pt-1.5 transition-all duration-700 ease-out opacity-100 translate-y-0 visible  ">
                                 <span class="text-[11px] font-mono text-gray-300 uppercase ">Нижнее давление</span>
                                 <span class="text-[9px] font-mono text-cyan-300 ">Bar</span>
                             </div>
-                            <div class="blockSetP1">
+                            <div class="blockSetP1 transition-all duration-700 ease-out opacity-100 translate-y-0 visible  ">
                                 <input type="number" id="p1MinInput" min="0.2" max="4.0" step="0.1" value="1.5" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
                             </div>
-                            <div class="blockSetP1 flex justify-between pt-1.5 ">
+                            <div class="blockSetP1 flex justify-between pt-1.5 transition-all duration-700 ease-out opacity-100 translate-y-0 visible  ">
                                 <span class="text-[10px] font-mono text-gray-300 uppercase "> Предельное давление</span>
                                 <span class="text-[9px] font-mono text-cyan-300 ">Bar</span>
                             </div>
-                            <div class="blockSetP1">
+                            <div class="blockSetP1 transition-all duration-700 ease-out opacity-100 translate-y-0 visible  ">
                                 <input type="number" id="p1LimitInput" min="2.0" max="6.0" step="0.1" value="5.0" class=" w-full  bg-cyber-panel border border-cyber-border rounded px-3 py-0 text-white ">
                             </div>
                             <!-- поиск воды -->
@@ -1622,27 +1670,76 @@ top-0 z-50 shadow-md  ">
         // }
 
         //переключение между режимами управления датчик давления или реле и показ/скрытие блока уставок
-        function checkControlPress(pumpNum){
-            const toggle = document.getElementById(`modeControlP${pumpNum}`); 
+        //выполнение проверки чекнутый именно флаг датчика если да то показываем уставки если нет то скрываем
+        function btnModeControl(pumpNum){
+            const toggle = document.getElementById(`modeControlP${pumpNum}`); //именно поле датчика
             const sensorDisplay=document.getElementById(`controlDisplaySensor${pumpNum}`);
             const releDisplay=document.getElementById(`controlDisplayRele${pumpNum}`);
-            const hiddenBlockSetP =document.querySelectorAll(`.blockSetP${pumpNum}`); //находим все классы с нужным именем
+            const hiddenBlock =document.querySelectorAll(`.blockSetP${pumpNum}`); //находим все классы которые скрываем
 
             if(toggle.checked){
+                // выбрано поле датчик
                 sensorDisplay.className="px-1 text-[10px] text-lime-200 bg-lime-800 rounded-lg  ";
                 releDisplay.className=" px-1 text-[10px]  ";
-                for (let i = 0; i < hiddenBlockSetP.length; i++) {
-                        hiddenBlockSetP[i].classList.remove('hidden'); //показать 
-                        } 
-            } else{
+                for (let i = 0; i < hiddenBlock.length; i++){
+                        hiddenBlock[i].classList.remove('hidden');
+                        }
+                // задержка выполнения для анимации
+                setTimeout(() => {
+                    for (let i = 0; i < hiddenBlock.length; i++) {
+                    hiddenBlock[i].classList.toggle('opacity-100',toggle.checked); // добавляем класс если toggle.checked= истина
+                    hiddenBlock[i].classList.toggle('translate-y-0',toggle.checked); // удаляем класс если toggle.checked= ложь
+                    hiddenBlock[i].classList.toggle('visible',toggle.checked);
+
+                    hiddenBlock[i].classList.toggle('opacity-0',!toggle.checked); 
+                    hiddenBlock[i].classList.toggle('-translate-y-4',!toggle.checked);
+                    hiddenBlock[i].classList.toggle('invisible',!toggle.checked);
+                    hiddenBlock[i].classList.toggle('pointer-events-none',!toggle.checked);
+                } 
+                 }, 100);
+                 
+              } else{
+                // выбрано поле  реле
                 sensorDisplay.className="px-1 text-[10px] ";
                 releDisplay.className="px-1 text-[10px]  text-lime-200 bg-lime-800 rounded-lg ";
-                for (let i = 0; i < hiddenBlockSetP.length; i++) {
-                        hiddenBlockSetP[i].classList.add('hidden'); //скрыть
-                        } 
-            }
+                for (let i = 0; i < hiddenBlock.length; i++) {
+                hiddenBlock[i].classList.toggle('opacity-100',toggle.checked); // добавляем класс если toggle.checked= истина
+                hiddenBlock[i].classList.toggle('translate-y-0',toggle.checked); // удаляем класс если toggle.checked= ложь
+                hiddenBlock[i].classList.toggle('visible',toggle.checked);
 
-        }
+                hiddenBlock[i].classList.toggle('opacity-0',!toggle.checked); 
+                hiddenBlock[i].classList.toggle('-translate-y-4',!toggle.checked);
+                hiddenBlock[i].classList.toggle('invisible',!toggle.checked);
+                hiddenBlock[i].classList.toggle('pointer-events-none',!toggle.checked);
+                } 
+                    setTimeout(() => {
+                            for (let i = 0; i < hiddenBlock.length; i++){
+                                hiddenBlock[i].classList.add('hidden');
+                            }
+                        }, 600);
+                    }
+            }   
+
+
+
+               
+               
+    
+ // hiddenBlock[i].classList.remove('hidden');
+// hiddenBlock[i].classList.add('hidden');
+ // hiddenBlock[i].classList.toggle('hidden',toggle.checked); 
+                // hiddenBlock[i].classList.toggle('sr-only',toggle.checked);
+
+// hiddenBlock[i].classList.remove('sr-only');
+                // hiddenBlock[i].classList.remove('hidden');
+ //  hiddenBlock[i].classList.add('sr-only');
+                //  hiddenBlock[i].classList.add('hidden');
+                // hiddenBlock[i].classList.toggle('hidden',!toggle.checked);
+                // hiddenBlock[i].classList.toggle('not-sr-only',toggle.checked);
+
+
+
+
         // показ и скрытие блока поиска воды
         function setFindWater(pumpNum){
           toggle = document.getElementById(`findWater_${pumpNum}_ActivKey`); //получаем состояние переключателя
