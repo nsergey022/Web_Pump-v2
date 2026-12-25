@@ -153,52 +153,44 @@ top-0 z-50 shadow-md  ">
          
             <span class="-mb-4 pl-2 font-bold text-[14px]">НАСОСНАЯ СТАНЦИЯ (водоснабжение дома)</span>
                      
-        <div id="pump1Card" class="bg-cyber-panel border-2 border-indigo-600 rounded-xl p-1 shadow-xl space-y-0.5 transition-all duration-300">
+        <div id="pump1Card" class=" bg-cyber-panel border-2 border-indigo-600 rounded-xl p-1 shadow-xl space-y-0.5 transition-all duration-300">
                 <!-- шапка блока насоса 1 -->
-            <div class="grid grid-flow-col grid-rows-2 grid-cols-9 gap-0">
-                <div class="col-span-3 row-span-2   bg-slate-700 rounded-lg">
+        <!-- <div class="grid grid-flow-col grid-rows-2 grid-cols-9 gap-x-1.5">
+            <div class="col-span-3 row-span-2  bg-gray-700/50 rounded-lg border-2 border-gray-700">
                 <div class="grid  grid-rows-2 grid-cols-1 ">
-                        <div class="flex justify-center">
-                            <p class="font-mono  text-[8px] text-white tracking-wide ">Режим управления:</p>
-                        </div>
-                        <div class="flex justify-center pb-0.5">
-                            <span id="controlModeDash1" class="px-2 font-mono font-bold text-[8px] text-green-400 rounded-lg bg-cyan-950  border border-cyan-500/80">
-                            Датчик давления
-                            </span>
-                        </div>
+                <div class="flex justify-center">
+                <span class="font-mono  text-[8px] text-white tracking-wide ">Режим управления:</span>
+                </div>
+                <div class="flex justify-center ">
+                <span id="controlModeDash1" class="px-2 font-mono font-bold text-[8px] text-green-400 rounded-lg bg-cyan-950  border border-cyan-500/80">
+                Датчик давления
+                </span>
                 </div>
                 </div>
-                    <div class="row-span-2 flex justify-center items-center pl-2 ">
-                    <div id="pump1IconBox" class="flex justify-center items-center p-1 rounded-lg bg-gray-800/50 text-gray-400 border border-gray-700 ">
-                        <i id="pump1Icon" class="fa-solid fa-fan text-[15px] "></i>
-                    </div>
-                    </div>
-
-                    <div class="col-span-2 flex  items-center justify-end pr-1 ">
-                        <span class="font-bold  text-[10px]  text-white tracking-wide pl-2">Насос:</span>
-                    </div>
-
-                    <div class="col-span-2 flex items-center justify-end pr-1  ">
-                        <span class="font-bold text-[10px]  text-white tracking-wide pl-2">Обогрев:</span>
-                    </div>
-                        <div class="col-span-2 flex  justify-start  items-center ">
-                            <span id="pump1StatusBadge" class=" w-full px-2 py-0 rounded-full text-[8px] font-mono font-bold bg-red-950 text-red-400 border border-red-800">
-                            ОСТАНОВЛЕН
-                            </span>
-                        </div>
-                            <div class="col-span-2 flex  justify-start items-center ">
-                                <span id="heat1Status" class="w-full  px-2.5 py-0 rounded-full text-[8px] font-mono font-bold bg-red-950 text-red-400 border border-red-800">
-                                ВЫКЛЮЧЕН
-                                </span>
-                            </div>
             </div>
+            
+               <div class="row-span-2 flex justify-center items-center ">
+                <div id="arrowBlock11" class="flex justify-center items-center p-1.5 rounded-lg bg-gray-700/50 text-gray-400 border-2 border-gray-700  ">
+                <i  id="arrowIcon11" class="fa-solid fa-rotate animate-spin]"></i>
+                </div>
+                </div>
+                
+                <div class="row-span-2 flex justify-center items-center ">
+                 <div id="lampBlock11" class="flex justify-center items-center p-1.5 rounded-lg bg-gray-700/50  border-2 border-gray-700 text-gray-400 ">
+                  <i id="lampIcon11" class="fa-brands fa-medapps font-bold"></i>
+                </div>
+                </div>
+
+
+        
+        </div> -->
 
             <!-- общий блок телеметрии -->
         <div class="grid grid-cols-3 gap-0.5 ">
                     <!-- блок контроля давления -->
             <div class="bg-cyber-bg px-1  rounded-lg border border-sky-700">
                         <div class="flex justify-center items-center  ">
-                        <span id="p1PressureDisplay" class="px-2 text-2xl font-mono font-bold text-cyan-300 ">3.50</span>
+                        <span id="p1PressureDisplay" class="px-2 text-2xl font-mono font-bold text-cyan-400 ">3.50</span>
                         <span class="text-[10px] font-mono  font-bold  text-cyan-400">Bаr</span>
                         </div>
                         <!-- <div class="flex justify-center  -mt-1"><span class="text-[10px] font-mono text-green-400">Bаr</span></div> -->
@@ -224,12 +216,56 @@ top-0 z-50 shadow-md  ">
                     </div>
              </div>
             </div>
+
+            <!-- новый вариант -->
+            <div class="grid grid-cols-3  gap-0.5">
+<div class="col-span-3 row-span-2 bg-gray-700/50 rounded-lg border-2 border-gray-700">
+    <div class="grid  grid-rows-2 grid-cols-1 ">
+        <div class="flex justify-center">
+        <span class="font-mono  text-[8px] text-white tracking-wide ">Режим управления:</span>
+        </div>
+        <div class="flex justify-center ">
+        <span id="controlModeDash1" class="px-2 font-mono font-bold text-[8px] text-green-400 rounded-lg bg-cyan-950  border border-cyan-500/80">
+        ПО ДАВЛЕНИЮ
+        </span>
+        </div>
+        </div>  
+</div>
+<div>
+    <div >
+        <div id="arrowBlock1" class="flex justify-center items-center p-1.5 rounded-lg bg-gray-700/50 text-gray-400 border-2 border-gray-700  ">
+        <i  id="arrowIcon1" class="fa-solid fa-rotate animate-spin]"></i>
+        </div>
+        </div>
+</div>
+<div>
+    <div >
+        <div id="lampBlock1" class="flex justify-center items-center p-1.5 rounded-lg bg-gray-700/50  border-2 border-gray-700 text-gray-400 ">
+         <i id="lampIcon1" class="fa-brands fa-medapps font-bold"></i>
+       </div>
+    </div>
+</div>
+<div>
+    <div class=" grid grid-rows-3 rounded-lg bg-gray-700/50  border-2 border-gray-700 text-gray-400 -space-y-0.5 p-0.5">
+        <div class="flex justify-center items-center " >
+            <i class="fa-solid fa-right-long text-[6px]"></i>
+        </div>
+        <div  class="flex justify-center items-center ">
+            <i class="fa-solid fa-water text-[10px]"></i>
+       </div>
+       <div class="flex justify-center items-center">
+        <i class="fa-solid fa-right-long  text-[6px]"></i>
+    </div>
+    </div>
+</div>    
+
+</div>
                             <!-- общий блок температура -->
-                <label > 
+         <label > 
             <div class="bg-cyber-bg px-1 rounded-lg border border-sky-700" id="blockHeat" >
                 <div class="flex items-baseline gap-1.5  justify-center">
-                 <span id="p1TempDisplay" class="text-2xl font-mono font-bold text-amber-200 items-center">24.5</span>
-                 <span class="text-2xs font-mono text-amber-200  ">°C</span>
+                 <span id="p1TempDisplay" class="text-2xl font-mono font-bold text-yellow-400 items-center">24.5</span>
+                 <span class="text-2xs font-mono text-yellow-400  ">°C</span>
                 </div>
                     <!-- блок уставок температуры -->
                 <div class=" grid grid-flow-row grid-rows-2 grid-cols-3 ">
@@ -280,7 +316,7 @@ top-0 z-50 shadow-md  ">
             </div>
             </label> 
                         <!-- поток -->       
-             <div class="grid grid-flow-row grid-rows-3 grid-cols-3 bg-cyber-bg  rounded-lg border border-sky-700 p-1">
+             <!-- <div class="grid grid-flow-row grid-rows-3 grid-cols-3 bg-cyber-bg  rounded-lg border border-sky-700 p-1">
                  <div class="col-span-3 flex justify-center">
                    <span class=" text-[10px] font-mono text-gray-300 ">ПРОТОК ВОДЫ</span>
                  </div>
@@ -295,7 +331,7 @@ top-0 z-50 shadow-md  ">
                     <span id="p1FlowStatus" class="px-2 py-0.1 text-[8px] font-mono text-green-400 rounded-full bg-green-950 border border-green-800 block  ">
                         ВКЛ</span>
                     </div>
-                </div>
+                </div> -->
         </div>
                                 <!-- режимы -->
                 <!-- <div class="bg-cyber-bg p-1.5 md:p-3 rounded-lg border border-cyber-border space-y-0.5">
@@ -361,10 +397,12 @@ top-0 z-50 shadow-md  ">
         </div>
                 <!-- кнопки -->
                 <div class="grid grid-cols-2 gap-2.5 py-3 px-2">
-                <button onclick="sendPumpCommand(1, 'START')" class="py-3 px-3 gap-2 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 text-cyber-neonGreen border border-emerald-500/50 font-mono font-bold text-xs  flex items-center justify-center transition glow-green btn-active touch-target-lg">
+                <!-- <button onclick="sendPumpCommand(1, 'START')" class="py-3 px-3 gap-2 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 text-cyber-neonGreen border border-emerald-500/50 font-mono font-bold text-xs  flex items-center justify-center transition glow-green btn-active touch-target-lg"> -->
+                    <button onclick="animateArrow(1, 1)" class="py-3 px-3 gap-2 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 text-cyber-neonGreen border border-emerald-500/50 font-mono font-bold text-xs  flex items-center justify-center transition glow-green btn-active touch-target-lg">
                     <i class="fa-solid fa-play text-sm"></i> ПУСК
                 </button>
-                <button onclick="sendPumpCommand(1, 'STOP')" class="py-3 px-3 gap-2 rounded-xl bg-rose-600/20 hover:bg-rose-600/30 text-cyber-neonRed border border-rose-500/50 font-mono font-bold text-xs  flex items-center justify-center  transition glow-red btn-active touch-target-lg">
+                <!-- <button onclick="sendPumpCommand(1, 'STOP')" class="py-3 px-3 gap-2 rounded-xl bg-rose-600/20 hover:bg-rose-600/30 text-cyber-neonRed border border-rose-500/50 font-mono font-bold text-xs  flex items-center justify-center  transition glow-red btn-active touch-target-lg"> -->
+                    <button onclick="animateArrow(1, 0)" class="py-3 px-3 gap-2 rounded-xl bg-rose-600/20 hover:bg-rose-600/30 text-cyber-neonRed border border-rose-500/50 font-mono font-bold text-xs  flex items-center justify-center  transition glow-red btn-active touch-target-lg"> 
                     <i class="fa-solid fa-square text-sm"></i> СТОП
                 </button>
                 </div>
@@ -374,17 +412,17 @@ top-0 z-50 shadow-md  ">
                        
     <div id="pump2Card" class="bg-cyber-panel border-2 border-indigo-600 rounded-xl p-1 shadow-xl space-y-0.5 transition-all duration-300">
                             <!-- шапка блока насоса 2 -->
-                        <div class="grid grid-flow-col grid-rows-2 grid-cols-9 gap-0">
-                            <div class="col-span-3 row-span-2   bg-slate-700 rounded-lg ">
-                            <div class="grid  grid-rows-2 grid-cols-1 ">
-                                    <div class="flex justify-center">
-                                        <p class="font-mono  text-[8px] text-white tracking-wide ">Режим управления:</p>
-                                    </div>
-                                    <div class="flex justify-center pb-0.5">
-                                        <span id="controlModeDash2" class="px-2 font-mono font-bold text-[8px] text-green-400 rounded-lg bg-cyan-950  border border-cyan-500/80">
-                                        Датчик давления
-                                        </span>
-                                    </div>
+          <div class="grid grid-flow-col grid-rows-2 grid-cols-9 gap-0">
+                <div class="col-span-3 row-span-2   bg-slate-700 rounded-lg ">
+                    <div class="grid  grid-rows-2 grid-cols-1 ">
+                        <div class="flex justify-center">
+                            <p class="font-mono  text-[8px] text-white tracking-wide ">Режим управления:</p>
+                         </div>
+                          <div class="flex justify-center pb-0.5">
+                           <span id="controlModeDash2" class="px-2 font-mono font-bold text-[8px] text-green-400 rounded-lg bg-cyan-950  border border-cyan-500/80">
+                           Датчик давления
+                            </span>
+                           </div>
                             </div>
                             </div>
                                 <div class="row-span-2 flex justify-center items-center  ">
@@ -1433,8 +1471,33 @@ top-0 z-50 shadow-md  ">
             appendLog(`[Запрос Н${pumpNum}]: Ожидание ответа STM32...`);
         }
 
+//вращение стрелок на экране
+    function animateArrow(pumpNum,running){
+    const block= document.getElementById(`arrowBlock${pumpNum}`);
+    const icon= document.getElementById(`arrowIcon${pumpNum}`);
+        if(running==1){
+            block.className="flex justify-center items-center p-1.5 rounded-lg bg-green-700/50 text-green-400 border-2 border-green-700  bg-green-500 shadow-lg shadow-green-500/50 ";
+            icon.className="fa-solid fa-rotate animate-spin [animation-duration:1s]";
+        } else {
+            block.className="flex justify-center items-center p-1.5 rounded-lg bg-gray-700/50 text-gray-400 border-2 border-gray-700  ";
+            icon.className="fa-solid fa-rotate ";
+        }
+    }
+ // лампа на экране 
+    function animateLamp(pumpNum,running){
+        const block= document.getElementById(`lampBlock${pumpNum}`);
+        const icon= document.getElementById(`lampIcon${pumpNum}`);
+        if(running==1){
+            block.className="flex justify-center items-center p-1.5 rounded-lg bg-yellow-700/50 text-yellow-400 border-2 border-yellow-700  bg-yellow-500 shadow-lg shadow-yellow-500/50 ";
+            icon.className="fa-brands fa-medapps font-bold";
+        } else {
+            block.className="flex justify-center items-center p-1.5 rounded-lg bg-gray-700/50  border-2 border-gray-700 text-gray-400 ";
+            icon.className="fa-brands fa-medapps font-bold";
+        }
+    }   
 // визуализация работы насосов на экране
         function setPumpState(pumpNum, isRunning) {
+           
             if (pumpNum === 1) pump1Running = isRunning;
             if (pumpNum === 2) pump2Running = isRunning;
 
@@ -1788,10 +1851,12 @@ top-0 z-50 shadow-md  ">
                 label.innerText = "ВКЛ";
                 label.className = " text-[10px] pl-1.5 text-green-400 font-mono block";
                 sendRawCommand(`AT+HEAT${heatNum}=ON`);
+                animateLamp(heatNum,1);
             } else {
                 label.innerText = "АВТО";
                 label.className = "text-[10px] pl-1.5 font-mono text-gray-300 block";     
                 sendRawCommand(`AT+HEAT${heatNum}=AUTO`);
+                animateLamp(heatNum,0);
             }
         }
 
