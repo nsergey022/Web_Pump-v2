@@ -189,48 +189,69 @@ top-0 z-50 shadow-md  ">
         <div class="grid grid-cols-3 gap-0.5 ">
                     <!-- блок контроля давления -->
             <div class="bg-cyber-bg px-1  rounded-lg border border-sky-700">
-                        <div class="flex justify-center items-center  ">
-                        <span id="p1PressureDisplay" class="px-2 text-2xl font-mono font-bold text-cyan-400 ">3.50</span>
-                        <span class="text-[10px] font-mono  font-bold  text-cyan-400">Bаr</span>
-                        </div>
-                        <!-- <div class="flex justify-center  -mt-1"><span class="text-[10px] font-mono text-green-400">Bаr</span></div> -->
+                    <div class="flex justify-center items-center items-baseline ">
+                    <span id="p1PressureDisplay" class="px-2 text-3xl font-mono font-bold text-cyan-400 ">3.50</span>
+                     <span class="text-[9px] font-mono  font-bold  text-cyan-400 pt-3">Bаr</span>
+                    </div>
                         <!-- блок уставок давления -->
-             <div class=" grid  grid-cols-3  -space-y-0.5">
-                  <div class="col-span-2 "  >
-                      <span class=" flex items-center  pl-1 text-[9px]  font-mono text-gray-400 block ">МАКС:</span>
+           <div class="-m-0" >             
+             <div class=" grid  grid-cols-3 ">
+                  <div class="col-span-2 pl-1  flex items-center ">
+                      <span class=" text-[9px] font-mono text-gray-400 block " >МАКС:</span>
                    </div>
-                   <div >
-                      <span id="p1MaxDash" class="flex  text-[9px] font-mono text-gray-400 ">3.50</span>
+                   <div class=" flex items-center ">
+                      <span id="p1MaxDash" class="text-[9px]  font-mono text-gray-400 block " >3.50</span>
                    </div>   
-                   <div class="col-span-2 "  >
-                    <span class=" flex pl-1 text-[9px] font-mono text-gray-400 block  ">МИН:</span> 
+                   <div class="col-span-2  flex pl-1"  >
+                    <span class=" text-[9px] font-mono text-gray-400  " >МИН:</span> 
                     </div>
-                    <div>
-                      <span id="p1MinDash" class=" flex  text-[9px] font-mono text-gray-400 ">1.50</span>
+                    <div class=" flex  items-center ">
+                      <span id="p1MinDash" class="text-[9px] font-mono text-gray-400 block" >1.50</span>
                     </div> 
-                    <div class="col-span-2 pt-0.5"  >
-                      <span id="p1LowTxt" class="text-[9px] flex pl-1 font-mono text-green-400" >Поиск воды: </span> 
+                    <div class="col-span-2  flex  items-center items-baseline pl-1 block" >
+                      <span  id="p1LowTxt" class=" text-[9px]   font-mono text-gray-400 "  >ПОИСК: </span> 
                     </div>
-                   <div class="pt-0.5 pb-1 "> 
-                      <span id="p1LowDash" class=" px-1 flex items-center justify-center text-[8px] font-mono text-green-400 rounded-full bg-green-950 border border-green-800 " >ВКЛ</span>
+                   <div class="flex items-center">
+                      <span id="p1LowDash" class=" px-2 -py-0.5 text-[8px] font-mono text-green-400 rounded-full bg-green-950 border border-green-800 " >
+                        ВКЛ</span>
                     </div>
+                    <!-- <div  class="col-span-2 flex items-center pl-1"  >
+                        <span id="p1FlowTxt" class=" text-[9px]   font-mono text-green-400 ">ПРОТОК:</span> 
+                      </div>
+                     <div class=" flex items-center justify-center py-1  ">
+                        <span id="p1FlowStatus" class=" px-1 text-[8px] font-mono text-green-400 rounded-full bg-green-950 border border-green-800 " >
+                            АКТИВ</span>
+                      </div> -->
              </div>
+            </div> 
             </div>
 
-            <!-- новый вариант -->
-            <div class="grid grid-cols-3  gap-0.5">
+            <!-- новый вариант центральный блок-->
+  <div class="grid grid-cols-3  gap-0.5">
+
 <div class="col-span-3 row-span-2 bg-gray-700/50 rounded-lg border-2 border-gray-700">
-    <div class="grid  grid-rows-2 grid-cols-1 ">
-        <div class="flex justify-center">
+    <div class="grid  grid-rows-3 grid-cols-2  ">
+        <div class=" col-span-2 flex justify-center items-center">
         <span class="font-mono  text-[8px] text-white tracking-wide ">Режим управления:</span>
         </div>
-        <div class="flex justify-center ">
-        <span id="controlModeDash1" class="px-2 font-mono font-bold text-[8px] text-green-400 rounded-lg bg-cyan-950  border border-cyan-500/80">
-        ПО ДАВЛЕНИЮ
-        </span>
+        <div class="flex justify-center items-center col-span-2 -mt-1">
+        <span id="controlModeDash1" class=" px-2 font-mono font-bold text-[7px] text-green-400 rounded-lg bg-cyan-950  border border-cyan-500/80  block">
+        Датчик давления (ВКЛ)</span>
         </div>
-        </div>  
+        <div  class=" flex justify-center  items-center col-span-2 pt-0.5"  >
+            <span id="p1FlowTxt" class=" px-1.5  font-mono text-[7px] text-green-400 rounded-lg bg-cyan-950  border border-cyan-500/80 block ">
+                Контроль протока (ВКЛ)</span> 
+          </div>
+          <!-- <div class=" flex items-center   ">
+            <span id="p1FlowStatus" class=" text-[8px] font-mono text-green-400 rounded-full bg-green-950 border border-green-800 " >
+                АКТИВ</span>
+          </div> -->
+
+    </div>  
 </div>
+
+
+<!-- блок иконки стрелок -->
 <div>
     <div >
         <div id="arrowBlock1" class="flex justify-center items-center p-1.5 rounded-lg bg-gray-700/50 text-gray-400 border-2 border-gray-700  ">
@@ -238,15 +259,11 @@ top-0 z-50 shadow-md  ">
         </div>
         </div>
 </div>
-<div>
-    <div >
-        <div id="lampBlock1" class="flex justify-center items-center p-1.5 rounded-lg bg-gray-700/50  border-2 border-gray-700 text-gray-400 ">
-         <i id="lampIcon1" class="fa-brands fa-medapps font-bold"></i>
-       </div>
-    </div>
-</div>
+
+<!-- блок иконки протока -->
 <div>
     <div class=" grid grid-rows-3 rounded-lg bg-gray-700/50  border-2 border-gray-700 text-gray-400 -space-y-0.5 p-0.5">
+        
         <div class="flex justify-center items-center " >
             <i class="fa-solid fa-right-long text-[6px]"></i>
         </div>
@@ -255,64 +272,61 @@ top-0 z-50 shadow-md  ">
        </div>
        <div class="flex justify-center items-center">
         <i class="fa-solid fa-right-long  text-[6px]"></i>
-    </div>
+       </div>
     </div>
 </div>    
-
+<!-- блок иконки лампы -->
+<div>
+    <div >
+        <div id="lampBlock1" class="flex justify-center items-center p-1.5 rounded-lg bg-gray-700/50  border-2 border-gray-700 text-gray-400 ">
+         <i id="lampIcon1" class="fa-brands fa-medapps font-bold"></i>
+       </div>
+    </div>
+</div>
 </div>
                             <!-- общий блок температура -->
          <label > 
             <div class="bg-cyber-bg px-1 rounded-lg border border-sky-700" id="blockHeat" >
                 <div class="flex items-baseline gap-1.5  justify-center">
-                 <span id="p1TempDisplay" class="text-2xl font-mono font-bold text-yellow-400 items-center">24.5</span>
-                 <span class="text-2xs font-mono text-yellow-400  ">°C</span>
+                 <span id="p1TempDisplay" class="text-3xl font-mono font-bold text-yellow-400 items-center">24.5</span>
+                 <span class="text-xs font-mono text-yellow-400  ">°C</span>
                 </div>
                     <!-- блок уставок температуры -->
-                <div class=" grid grid-flow-row grid-rows-2 grid-cols-3 ">
-                   <div >
-                    <span class=" text-[9px]  font-mono text-gray-400 block">МАКС:</span>
+                <div class=" grid  grid-rows-2 grid-cols-3 pb-2 ">
+                   <div class="col-span-2 flex items-center" >
+                    <span class=" text-[9px]  font-mono text-gray-400 ">МАКС:</span>
                     </div>
-                   <div class=" text-[9px]  font-mono text-gray-400 block">
-                    <span id="h1MaxDash">10.5</span>
+                   <div class="flex items-center" >
+                    <span id="h1MaxDash" class=" text-[9px]  font-mono text-gray-400 >10.5"> 
+                        10.5</span>
                     </div>
-                   <div ></div> <!--пустая ячейка -->
-                   <div>
-                    <span class="text-[9px] font-mono text-gray-400 block ">МИН:</span>
+                   
+                   <div class="col-span-2 flex items-center">
+                    <span class="text-[9px] font-mono text-gray-400  ">
+                        МИН:</span>
                     </div>
-                   <div class=" text-[9px] font-mono text-gray-400 block">
-                            <span id="h1MinDash">1.50</span>
+                   <div class="flex items-center text-[9px] font-mono text-gray-400 ">
+                       <span id="h1MinDash" class=" text-[9px] font-mono text-gray-400 ">
+                        1.50</span>
                     </div>
-                    <div ></div> <!--пустая ячейка -->
-                </div>
                     <!-- ручной вкл выкл нагрев  -->
-                 <div class=" grid grid-cols-3  ">
-                    <div class="col-span-1  ">
-                     <span class="text-[8px] font-mono text-gray-300 block pt-0.5" >
-                        Обогрев:</span>
+                    <div class=" flex items-center">
+                     <span class="text-[8px] font-mono text-gray-300 " >
+                        Нагрев:</span>
                     </div>
-                    <div class="col-span-1  ">
-                      <span id="h1ModeLabel" class="text-[10px] pl-1 font-mono text-gray-300 block" >АВТО</span>
+                    <div class=" flex items-center ">
+                      <span id="h1ModeLabel" class="text-[8px] pl-1 font-mono text-gray-300 " >АВТО</span>
                     </div>
                     <div >
                        <div class="flex justify-center">
                        <div  class="relative inline-flex items-center ">
-                                 <input type="checkbox" id="h1ModeToggle" onchange="toggleHeatControlMode(1)" class="sr-only peer">
-                                  <div class="w-8 h-3 bg-gray-700 peer-focus:outline-none rounded-full 
-                                            peer peer-checked:after:translate-x-5 
-                                            peer-checked:after:border-white 
-                                            after:content-[''] 
-                                            after:absolute 
-                                            after:top-[0px] after:left-[2px] 
-                                            after:bg-white 
-                                            after:border-gray-300 after:border after:rounded-full 
-                                            after:h-3 after:w-3 
-                                            after:transition-all
-                                            peer-checked:bg-green-500">
-                                  </div>
+                        <input type="checkbox" id="h1ModeToggle" onchange="toggleHeatControlMode(1)" class="sr-only peer">
+                         <div class="w-8 h-3 bg-gray-700 peer-focus:outline-none rounded-full  peer peer-checked:after:translate-x-5  peer-checked:after:border-white  after:content-['']  after:absolute  after:top-[0px] after:left-[2px]  after:bg-white  after:border-gray-300 after:border after:rounded-full  after:h-3 after:w-3  after:transition-all peer-checked:bg-green-500">
+                            </div>
                         </div>
                         </div>
                     </div>
-              </div>
+     </div>
             </div>
             </label> 
                         <!-- поток -->       
